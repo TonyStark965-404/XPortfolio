@@ -1,0 +1,1023 @@
+<!--During my participation in Stardance, many people told me it was confusing
+to review my code due to the small 2-3 character variable names, so this time I'm trying to use
+bigger and more unique variable names to cause less confusion :)-->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#245edb">
+    <title>Windows XPortfolio</title>
+    <link rel="icon" type="image/x-icon" href="./images/XP.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    <link href="./css/main.css" rel="stylesheet">
+</head>
+
+<body>
+    <!--Pre-Boot Prompt-->
+    <!--<div class="scrn" id="fsg">
+        <div class="bios-stg" id="bstage">
+            <img class="bios-ico" src="./images/github-pfp.png" alt="">
+            <pre class="bios-txt">AXIS Modular BIOS v4.51PG, A Fluetro Systems Ally
+Copyright (C) 2008-2026, TonyStark965-404.
+
+AXIS Sys BIOS v.3.2.2
+
+
+
+Main Processor : Intel® Pentium® 4 @ 2.80GHz
+Memory Testing :  2097152K OK
+
+Detecting Primary Master ... Virtual Hard Disk C:
+Detecting Primary Slave  ... None
+Detecting Secondary Master ... None
+Detecting Secondary Slave  ... None
+
+Initializing USB Controllers ... Done
+
+
+
+Press &lt;F1&gt; to go full screen and continue</pre>
+        </div>
+    </div>-->
+    <!--Boot Screen--><!--
+    <div class="scrn hd" id="bts">
+        <div class="bt-stg" id="bstage">
+            <img class="bt-logo" src="./images/boot-logo.png" alt="">
+            <div class="bt-bar">
+                <div class="bt-blks"><i></i><i></i><i></i></div>
+            </div>
+            <div class="bt-cpy">Copyright © Microsoft Corporation</div>
+            <div class="bt-ms">Microsoft<sup>®</sup></div>
+        </div>
+    </div>-->
+    <!--Welcome Screen--><!--
+    <div class="scrn hd" id="wls">
+        <div class="wl-t"></div>
+        <div class="wl-m"><span>welcome</span></div>
+        <div class="wl-b"></div>
+    </div>-->
+    <!--Logged off screen-->
+    <div class="scrn hd" id="wl">
+        <div class="wl-t"></div>
+        <div class="wl-n">
+            <div class="wl-l">
+                <div class="wl-brand">
+                    <img class="wl-logo" src="./images/xp-logo.png" alt="">
+                </div>
+                <div class="wlcm"><span>welcome</span></div>
+                <p class="wl-hint">To begin, click your user name</p>
+            </div>
+            <div class="wl-div"></div>
+            <div class="wl-r">
+                <button class="wl-user" id="wlUser" type="button">
+                    <img class="wl-ava" src="./images/pfp.png" alt="">
+                    <div class="spans">
+                        <span class="wl-name">Ansh</span>
+                        <span class="wl-bt">Loading your personal settings...</span>
+                    </div>
+                </button>
+            </div>
+        </div>
+        <div class="wl-b">
+            <button class="wl-off" id="wlOff" type="button">
+                <span class="wl-pwr"><img src="./images/std.png"></span>
+                <span>Turn off computer</span>
+            </button>
+            <p class="wl-note">After you log on, you can add or change accounts.<br>Just go to Control Panel and click
+                User Accounts.</p>
+        </div>
+    </div>
+    <!--Blank-->
+    <div class="scrn" id="blnk">
+    </div>
+    <!--Logging off screen-->
+    <div class="scrn hd" id="lf">
+        <div class="wl-t"></div>
+        <div class="wl-n">
+            <div class="wl-l">
+                <div class="wl-brand">
+                    <img class="wl-logo" src="./images/xp-logo.png" alt="">
+                </div>
+                <div class="lgof"><span>Logging off...</span></div>
+            </div>
+            <div class="wl-r">
+            </div>
+        </div>
+        <div class="wl-b">
+        </div>
+    </div>
+    <!--Shutting down Screen-->
+    <div class="scrn hd" id="sf">
+        <div class="wl-t"></div>
+        <div class="wl-n">
+            <div class="wl-l">
+                <div class="wl-brand">
+                    <img class="wl-logo" src="./images/xp-logo.png" alt="">
+                </div>
+                <div class="lgof"><span>Windows is Shutting down...</span></div>
+            </div>
+            <div class="wl-r">
+            </div>
+        </div>
+        <div class="wl-b">
+        </div>
+    </div>
+    <!--Grayscale filter-->
+    <div class="dim" id="dim" hidden></div>
+    <!--Turn off window-->
+    <div class="xpdlg" id="dlgOff" hidden>
+        <div class="xpdlg-top"><span>Turn off computer</span><img src="./images/xp-flag.png" alt=""></div>
+        <div class="xpdlg-mid">
+            <button class="opt" data-act="fluetro"><img src="./images/resf.png" alt=""><span>Restart to
+                    Fluetro</span></button>
+            <button class="opt" data-act="off"><img src="./images/std.png" alt=""><span>Turn Off</span></button>
+            <button class="opt" data-act="restart"><img src="./images/restart.png" alt=""><span>Restart</span></button>
+        </div>
+        <div class="xpdlg-bot"><button class="xpbtn" data-act="cancel">Cancel</button></div>
+    </div>
+    <!--Log Off Screen-->
+    <div class="xpdlg two" id="dlgLogoff" hidden>
+        <div class="xpdlg-top"><span>Log Off Windows</span><img src="./images/xp-flag.png" alt=""></div>
+        <div class="xpdlg-mid">
+            <button class="opt dis" data-act="switch"><img src="./images/switch.png" alt=""><span>Switch to
+                    Lucid-o-Prism</span></button>
+            <button class="opt" data-act="logoff"><img src="./images/log.png" alt=""><span>Log Off</span></button>
+        </div>
+        <div class="xpdlg-bot"><button class="xpbtn" data-act="cancel">Cancel</button></div>
+    </div>
+    <main class="desktop">
+        <!-- Desktop icons -->
+        <div class="desktop-icons">
+            <button class="desktop-icon" id="mdc" title="Browse my repositories">
+                <img src="./images/v13_7.png" alt="">
+                <span>My Documents</span>
+            </button>
+
+            <button class="desktop-icon mcp" title="Explore my projects">
+                <img src="./images/v13_5.png" alt="">
+                <span>My Computer</span>
+            </button>
+
+            <button class="desktop-icon" title="Recycle Bin" id="rcb">
+                <img src="./images/v13_3.png" alt="">
+                <span>Recycle Bin</span>
+            </button>
+
+            <button class="desktop-icon" id="broop" title="Open Browser">
+                <img src="./images/bro.png" alt="">
+                <span>Browser</span>
+            </button>
+        </div>
+        <!-- Paint Window-->
+        <div class="appwin" id="paintWindow" data-app="paint">
+            <div class="win-frame">
+                <div class="wintit">
+                    <div class="wintit-info">
+                        <img src="./images/Paint.png" alt="Paint">
+                        <span>Paint</span>
+                    </div>
+
+                    <div class="winctrl">
+                        <button class="winbtn mini" type="button" title="Minimize" aria-label="Minimize">
+                        </button>
+
+                        <button class="winbtn max" type="button" title="Maximize" aria-label="Maximize">
+                        </button>
+
+                        <button class="winbtn cl" type="button" title="Close" aria-label="Close">
+                        </button>
+                    </div>
+                </div>
+                <div class="win-body">
+                    <div class="wincon painc">
+                        <iframe src="https://jspaint.app/" title="Paint" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--ARP-->
+        <div class="appwin" id="arpWindow" data-app="arpro">
+            <div class="win-frame">
+                <div class="wintit">
+                    <div class="wintit-info">
+                        <img src="./images/arp.png" alt="ARP">
+                        <span>Add or Remove Programs</span>
+                    </div>
+
+                    <div class="winctrl">
+                        <button class="winbtn mini" type="button" title="Minimize" aria-label="Minimize">
+                        </button>
+
+                        <button class="winbtn max" type="button" title="Maximize" aria-label="Maximize">
+                        </button>
+
+                        <button class="winbtn cl" type="button" title="Close" aria-label="Close">
+                        </button>
+                    </div>
+                </div>
+                <div class="win-body">
+                    <div class="wincon arp">
+                        <aside class="arp-nav">
+                            <button class="arp-btn sel" type="button"><img src="./images/arpc.png">Change or Remove Programs</button>
+                            <button class="arp-btn" type="button"><img src="./images/arpa.png">Add New Programs</button>
+                            <button class="arp-btn" type="button"><img src="./images/arpco.png">Add/Remove Windows Components</button>
+                            <button class="arp-btn" type="button"><img src="./images/arpd.png">Set Program Access and Defaults</button>
+                        </aside>
+                        <section class="arp-main">
+                            <div class="arp-bar">
+                                <span>Currently installed programs:</span>
+                                <label class="chk"><input type="checkbox">Show updates</label>
+                                <span class="sortlbl">Sort by:</span>
+                                <select id="arpSort">
+                                    <option>Name</option>
+                                    <option>Size</option>
+                                    <option>Frequency of use</option>
+                                    <option>Date last used</option>
+                                </select>
+                            </div>
+                            <div class="arp-list" id="arpList">
+                                <div class="arp-row">
+                                    <div class="arp-head">
+                                        <img src="./images/Minesweeper.png" alt="">
+                                        <span class="nm">Fluent Minesweeper</span>
+                                        <span class="sz">Size   <b>2.4MB</b></span>
+                                    </div>
+                                </div>
+                                <div class="arp-row">
+                                    <div class="arp-head">
+                                        <img src="./images/F2048.svg" alt="">
+                                        <span class="nm">Fluent 2048</span>
+                                        <span class="sz">Size   <b>1.8MB</b></span>
+                                    </div>
+                                </div>
+                                <div class="arp-row">
+                                    <div class="arp-head">
+                                        <img src="./images/calc.png" alt="">
+                                        <span class="nm">Calculator</span>
+                                        <span class="sz">Size   <b>769KB</b></span>
+                                    </div>
+                                </div>
+                                <div class="arp-row">
+                                    <div class="arp-head">
+                                        <img src="./images/fluetro.png" alt="">
+                                        <span class="nm">Fluetro OS Extension</span>
+                                        <span class="sz">Size   <b>15.9MB</b></span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="arp-row">
+                                    <div class="arp-head">
+                                        <img src="./images/bro2.png" alt="">
+                                        <span class="nm">Browser</span>
+                                        <span class="sz">Size   <b>15.9MB</b></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Display Properties-->
+        <div class="appwin" id="dispWindow" data-app="display">
+            <div class="win-frame">
+                <div class="wintit">
+                    <div class="wintit-info">
+                        <span>Display Properties</span>
+                    </div>
+
+                    <div class="winctrl">
+                        <button class="winbtn help" type="button"
+                            title="The other tabs in this window are purely visual and don't do anything"
+                            aria-label="Help">
+                        </button>
+                        <button class="winbtn cl" type="button" title="Close" aria-label="Close">
+                        </button>
+                    </div>
+                </div>
+                <div class="win-body">
+                    <div class="wincon dispc">
+                        <div class="tabs">
+                            <button class="tab" type="button">Themes</button>
+                            <button class="tab sel" type="button">Desktop</button>
+                            <button class="tab" type="button">Screen Saver</button>
+                            <button class="tab" type="button">Appearance</button>
+                            <button class="tab" type="button">Settings</button>
+                        </div>
+
+                        <div class="tabpanel">
+                            <div class="mon">
+                                <div class="mon-screen" id="monScreen"></div>
+                                <img class="mon-frame" src="./images/monitor.png" alt="">
+                            </div>
+
+                            <div class="lbl" style="left:14px;top:188px">Background:</div>
+                            <div class="bglist" id="bgList"></div>
+
+                            <button class="xpbtn" id="dwBrowse" type="button"
+                                style="left:297px;top:208px">Browse...</button>
+                            <input id="browseInput" type="file" accept="image/*">
+                            <div class="lbl" style="left:296px;top:242px">Position:</div>
+                            <select id="bgPos" style="left:297px;top:259px">
+                                <option value="center">Center</option>
+                                <option value="tile">Tile</option>
+                                <option value="stretch" selected>Stretch</option>
+                            </select>
+                            <div class="lbl" style="left:296px;top:288px">Color:</div>
+                            <button class="colorbtn" id="colorBtn" type="button"
+                                style="left:297px;top:306px"><i></i><b></b></button>
+                            <input type="color" id="colorInput" value="#004e98" hidden>
+
+                            <button class="xpbtn cust" type="button" style="left:15px;top:328px">Customize
+                                Desktop...</button>
+                        </div>
+
+                        <div class="dlgbtns">
+                            <button class="xpbtn def" id="dwOk" type="button" data-close>OK</button>
+                            <button class="xpbtn" id="dwCancel" type="button" data-close>Cancel</button>
+                            <button class="xpbtn" id="dwApply" type="button" disabled>Apply</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </div>
+        </div>
+        <!--System Properties-->
+        <div class="appwin dlg" id="syspWindow" data-app="system">
+            <div class="win-frame">
+                <div class="wintit">
+                    <div class="wintit-info">
+                        <span>Display Properties</span>
+                    </div>
+
+                    <div class="winctrl">
+                        <button class="winbtn help" type="button"
+                            title="The other tabs in this window are purely visual and don't do anything"
+                            aria-label="Help">
+                        </button>
+                        <button class="winbtn cl" type="button" title="Close" aria-label="Close">
+                        </button>
+                    </div>
+                </div>
+                <div class="win-body">
+                    <div class="wincon dlgbody">
+                        <div class="tabs rows">
+                            <div class="row">
+                                <button class="tab" type="button" data-t="restore">System Restore</button>
+                                <button class="tab" type="button" data-t="updates">Automatic Updates</button>
+                                <button class="tab" type="button" data-t="remote">Remote</button>
+                            </div>
+                            <div class="row">
+                                <button class="tab sel" type="button" data-t="general">General</button>
+                                <button class="tab" type="button" data-t="name">Computer Name</button>
+                                <button class="tab" type="button" data-t="hw">Hardware</button>
+                                <button class="tab" type="button" data-t="adv">Advanced</button>
+                            </div>
+                        </div>
+
+                        <div class="tabpanel sp">
+                            <div class="pane" data-p="general">
+                                <img class="sp-img" src="./images/sysmon.png" alt="">
+                                <div class="sp-text">
+                                    <div class="h">System:</div>
+                                    <div>Microsoft Windows XPortfolio</div>
+                                    <div>Version 2002</div>
+                                    <div>Service Pack 3</div>
+                                    <div class="h g8">Registered to:</div>
+                                    <div>Ansh</div>
+                                    <div class="g18">12345-678-9101112-13144</div>
+                                    <div class="h g18">Computer:</div>
+                                    <div>Intel® Pentium® 4 @ 2.80GHz</div>
+                                    <div>1.00 GB of RAM</div>
+                                    <div>Physical Address Extension</div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dlgbtns">
+                            <button class="xpbtn def" type="button" data-close>OK</button>
+                            <button class="xpbtn" type="button" data-close>Cancel</button>
+                            <button class="xpbtn" type="button" disabled>Apply</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Repo Viewer-->
+        <div class="appwin" id="rvWindow" data-app="repoviewer">
+            <div class="win-frame">
+                <div class="wintit">
+                    <div class="wintit-info">
+                        <img src="https://favicon.run/favicon?domain=gitingest.com&sz=32" alt="Paint">
+                        <span>Gitingest Repo Viewer</span>
+                    </div>
+
+                    <div class="winctrl">
+                        <button class="winbtn mini" type="button" title="Minimize" aria-label="Minimize">
+                        </button>
+
+                        <button class="winbtn max" type="button" title="Maximize" aria-label="Maximize">
+                        </button>
+
+                        <button class="winbtn cl" type="button" title="Close" aria-label="Close">
+                        </button>
+                    </div>
+                </div>
+                <div class="win-body">
+                    <div class="wincon painc">
+                        <iframe id="rvif" src="" title="Repo Viewer" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Minesweeper-->
+        <div class="appwin" id="minesweeperWindow" data-app="minesweeper">
+            <div class="win-frame">
+                <div class="wintit">
+                    <div class="wintit-info">
+                        <img src="./images/Minesweeper.png" alt="Minesweeper">
+                        <span>Minesweeper</span>
+                    </div>
+                    <div class="winctrl">
+                        <button class="winbtn mini" type="button" title="Minimize" aria-label="Minimize">
+                        </button>
+
+                        <button class="winbtn max" type="button" title="Maximize" aria-label="Maximize">
+                        </button>
+
+                        <button class="winbtn cl" type="button" title="Close" aria-label="Close">
+                        </button>
+                    </div>
+                </div>
+                <div class="win-body">
+                    <div class="wincon msc">
+                        <iframe src="https://tonystark965-404.github.io/Fluent-Minesweeper/" title="Minesweeper"
+                            loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--2048-->
+        <div class="appwin" id="ftWindow" data-app="2048">
+            <div class="win-frame">
+                <div class="wintit">
+                    <div class="wintit-info">
+                        <img src="./images/F2048.svg" alt="2048">
+                        <span>2048</span>
+                    </div>
+                    <div class="winctrl">
+                        <button class="winbtn mini" type="button" title="Minimize" aria-label="Minimize">
+                        </button>
+
+                        <button class="winbtn max" type="button" title="Maximize" aria-label="Maximize">
+                        </button>
+
+                        <button class="winbtn cl" type="button" title="Close" aria-label="Close">
+                        </button>
+                    </div>
+                </div>
+                <div class="win-body">
+                    <div class="wincon tfc">
+                        <iframe src="https://tonystark965-404.github.io/Fluent-2048/" title="2048" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Browser-->
+        <div class="appwin" id="browserWindow" data-app="brow">
+            <div class="win-frame">
+                <div class="wintit">
+                    <div class="wintit-info">
+                        <img src="./images/bro2.png" alt="browser">
+                        <span>Browser</span>
+                    </div>
+                    <div class="winctrl">
+                        <button class="winbtn mini" type="button" title="Minimize" aria-label="Minimize">
+                        </button>
+                        <button class="winbtn max" type="button" title="Maximize" aria-label="Maximize">
+                        </button>
+                        <button class="winbtn cl" type="button" title="Close" aria-label="Close">
+                        </button>
+                    </div>
+                </div>
+                <div class="win-body">
+                    <div class="wincon brc">
+                        <iframe src="https://tonystark965-404.github.io/WebOS-Browser/" title="Browser" loading="lazy">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Explorer-->
+        <div class="appwin" id="explorerWindow" data-app="exp">
+            <div class="win-frame">
+                <div class="wintit">
+                    <div class="wintit-info e">
+                        <img src="./images/cmp.png" alt="explorer">
+                        <span>My Computer</span>
+                    </div>
+                    <div class="winctrl">
+                        <button class="winbtn mini" type="button" title="Minimize" aria-label="Minimize">
+                        </button>
+                        <button class="winbtn max" type="button" title="Maximize" aria-label="Maximize">
+                        </button>
+                        <button class="winbtn cl" type="button" title="Close" aria-label="Close">
+                        </button>
+                    </div>
+                </div>
+                <div class="win-body">
+                    <div class="wincon exc">
+                        <div class="exp">
+                            <div class="menu">
+                                <span>File</span>
+                                <span>Edit</span>
+                                <span>View</span>
+                                <span>Favorites</span>
+                                <span>Tools</span>
+                                <span>Help</span>
+                            </div>
+                            <div class="tb">
+                                <button type="button" id="back" title="Back"><img src="./images/bk.png">Back<span
+                                        class="smar"></span></button>
+                                <button type="button" id="forward" title="Forward"><img src="./images/fd.png"><span
+                                        class="smar"></span></button>
+                            </div>
+                            <div class="adr">
+                                <label for="path">Address</label>
+                                <div class="adbr">
+                                    <img src="./images/cmp.png" alt="explorer">
+                                    <input id="path" type="text" value="My Computer" autocomplete="off">
+                                    <button type="button" id="drpdwn"></button>
+                                </div>
+                                <button type="button" id="go"><img src="./images/Go.png">Go</button>
+                            </div>
+                            <div class="stuff">
+                                <aside class="sb">
+                                    <section class="grp" id="sys">
+                                        <h3 class="tasks">System Tasks</h3>
+                                        <div class="grpcon">
+                                            <button type="button" id="sin"
+                                                title="View information about this system"><img
+                                                    src="./images/sin.png">View system
+                                                information</button>
+                                            <button type="button" id="arpsb"
+                                                title="Shows a list of programs made by Ansh that are implemented here"><img
+                                                    src="./images/arp.png">Add or remove
+                                                programs</button>
+                                            <button type="button" id="chs" title="Personalize"><img
+                                                    src="./images/stg.png">Change
+                                                a Setting</button>
+                                        </div>
+                                    </section>
+                                    <section class="grp">
+                                        <h3>Other Places</h3>
+                                        <div class="grpcon">
+                                            <button type="button" data-loc="My Computer"><img src="./images/cmp.png">My
+                                                Computer</button>
+                                            <button type="button"
+                                                data-loc="C:\Documents and Settings\Ansh\Documents"><img
+                                                    src="./images/v13_8.png">My Documents</button>
+                                            <button type="button"
+                                                data-loc="C:\Documents and Settings\All Users\Documents"><img
+                                                    src="./images/fldm.png">Shared
+                                                Documents</button>
+                                            <button type="button" id="ctrl" data-loc="Control Panel"><img
+                                                    src="./images/stg.png">Control Panel</button>
+                                        </div>
+                                    </section>
+                                    <section class="grp">
+                                        <h3 class="minimi">Details</h3>
+                                    </section>
+                                </aside>
+                                <aside class="sbcp">
+                                    <section class="grp">
+                                        <h3 class="tasks cp"><img src="./images/stg.png" alt="">Control Panel</h3>
+                                        <div class="grpcon">
+                                            <button type="button" id="cpcat"><img src="./images/stg.png">Switch to
+                                                Category View</button>
+                                        </div>
+                                    </section>
+                                    <section class="grp">
+                                        <h3>See Also</h3>
+                                        <div class="grpcon">
+                                            <button type="button"><img src="./images/upd.png">Windows Update</button>
+                                            <button type="button"><img src="./images/hlp.png">Help and Support</button>
+                                        </div>
+                                    </section>
+                                </aside>
+                                <main class="main" id="view">
+                                    <section class="category">
+                                        <h3>ㅤ Files Stored on This Computer</h3>
+                                        <div class="items">
+                                            <button class="item" type="button"
+                                                data-loc="C:\Documents and Settings\All Users\Documents"
+                                                data-type="folder">
+                                                <img src="./images/fld.png" alt="">
+                                                <span>Shared Documents</span>
+                                            </button>
+                                            <button class="item" type="button"
+                                                data-loc="C:\Documents and Settings\Ansh\Documents" data-type="special">
+                                                <img src="./images/fld.png" alt="">
+                                                <span>Ansh's Documents</span>
+                                            </button>
+                                        </div>
+                                    </section>
+                                    <section class="category">
+                                        <h3>ㅤ Hard Disk Drives</h3>
+                                        <div class="items">
+                                            <button class="item" type="button" data-loc="C:\" data-type="drive">
+                                                <img src="./images/drive.png" alt="">
+                                                <span>Local Disk (C:)</span>
+                                            </button>
+                                        </div>
+                                    </section>
+                                </main>
+                            </div>
+                            <div class="status">
+                                <span id="cnt">3 objects</span>
+                                <span id="sel"><img src="./images/cmp.png" alt="explorer">
+                                    <span>My Computer</span></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Help & Support-->
+        <div class="appwin" id="helpWindow" data-app="hlw">
+            <div class="win-frame">
+                <div class="wintit">
+                    <div class="wintit-info">
+                        <img src="./images/hlp.png" alt="help">
+                        <span>Help & Support</span>
+                    </div>
+                    <div class="winctrl">
+                        <button class="winbtn mini" type="button" title="Minimize" aria-label="Minimize">
+                        </button>
+                        <button class="winbtn max" type="button" title="Maximize" aria-label="Maximize">
+                        </button>
+                        <button class="winbtn cl" type="button" title="Close" aria-label="Close">
+                        </button>
+                    </div>
+                </div>
+                <div class="win-body">
+                    <div class="wincon helpc">
+                        <div class="upd-heading">
+                            <div class="project-icon">
+                                <img src="./images/hlp.png">
+                            </div>
+                            <div class="hdi">
+                                <h1>Help & Support</h1>
+                                <p>Everything you need to know about using this desktop.</p>
+                            </div>
+                        </div>
+                        <div class="updsep"></div>
+                        <div class="hlpcon">
+                            <section class="hlpsec">
+                                <h2>Welcome!</h2>
+                                <p>Welcome to my interactive desktop Portfolio! This experience is inspired by Windows
+                                    XP and is designed to give you a different unique way to explore my work, projects,
+                                    and online profiles</p>
+                                <p>This guide will walk you through the desktop and explain what you can find in each
+                                    application.</p>
+                            </section>
+                            <section class="hlpsec">
+                                <h2>Getting Started</h2>
+                                <p>Double-click an icon on the desktop to open its application. You can move the windows
+                                    around by dragging their title bars.</p>
+                                <p>Use the buttons in the top-right corner of a window to minimize, maximize/restroe
+                                    down or close it. Click a window (on the title bar for Paint, Browser, and Games) to
+                                    bring it to the front or Double-click on the Title-bar to Maximize/Restore down.
+                                </p>
+                            </section>
+                            <section class="hlpsec">
+                                <h2>The Taskbar & Start Menu</h2>
+                                <p>The taskbar displays your currently open applications. Click an application's taskbar
+                                    button to switch to it, restore it, or minimize it.</p>
+                                <p>The Start menu gives you access to applications, personal settings, and other parts
+                                    of the desktop.</p>
+                            </section>
+                            <section class="hlpsec">
+                                <h2>Exploring My Work</h2>
+                                <p>
+                                    <strong>Windows Update</strong> highlights my latest project.
+                                    <strong>Windows Catalog</strong> contains links to my profiles
+                                    across the internet.
+                                </p>
+                                <p>
+                                    <strong>My Documents</strong> showcases completed
+                                    projects, while <strong>My Computer</strong> contains
+                                    what I'm actively working on/learning and repositories
+                                    I've contributed to in separate places.
+                                </p>
+                                <p>
+                                    The <strong>Recycle Bin</strong> contains projects
+                                    that have been cancelled or postponed.
+                                </p>
+                            </section>
+                            <section class="hlpsec">
+                                <h2>Personalizing your Desktop</h2>
+                                <p>Open <strong>Personalize</strong> from Settings in the Start menu to browse the
+                                    available wallpapers. Select one you like and click OK to change your desktop
+                                    background.</p>
+                            </section>
+                            <section class="hlpsec">
+                                <h2>About this Experience</h2>
+                                <p>As said earlier, this desktop is a personal portfolio and not a real Operating
+                                    System. Its interface recreates the look and feel of Windows XP while providing an
+                                    interactive and fun way to explore my work.</p>
+                                <p>Some files and options are visual demonstrations. They don't necessarily represent
+                                    actual files on your computer.</p>
+                            </section>
+                            <div class="hlpft">
+                                <p>That's all for now. Thanks for stopping by to check out my work! ( ;</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Catalog-->
+        <div class="appwin" id="catalogWindow" data-app="catw">
+            <div class="win-frame">
+                <div class="wintit">
+                    <div class="wintit-info">
+                        <img src="./images/cat.png" alt="catalog">
+                        <span>Catalog</span>
+                    </div>
+                    <div class="winctrl">
+                        <button class="winbtn mini" type="button" title="Minimize" aria-label="Minimize">
+                        </button>
+                        <button class="winbtn max" type="button" title="Maximize" aria-label="Maximize">
+                        </button>
+                        <button class="winbtn cl" type="button" title="Close" aria-label="Close">
+                        </button>
+                    </div>
+                </div>
+                <div class="win-body">
+                    <div class="wincon catc">
+                        <div class="upd-heading">
+                            <div class="project-icon">
+                                <img src="./images/cat.png">
+                            </div>
+                            <div class="hdi">
+                                <h1>Find me Online</h1>
+                                <p>See where you can find me across the Internet.</p>
+                            </div>
+                        </div>
+                        <div class="updsep"></div>
+                        <div class="cat-links">
+                            <a class="cat-link" href="YOUR_INSTAGRAM_URL" target="_blank" rel="noopener noreferrer">
+                                <img src="./images/sd.png" alt="">
+                                <span>Stardance by Hack Club</span>
+                            </a>
+                            <a class="cat-link" href="YOUR_INSTAGRAM_URL" target="_blank" rel="noopener noreferrer">
+                                <img src="./images/ph.png" alt="">
+                                <span>PHANTOM by Hack Club</span>
+                            </a>
+                            <a class="cat-link" href="YOUR_GITHUB_URL" target="_blank" rel="noopener noreferrer">
+                                <img src="./images/github.png" alt="">
+                                <span>GitHub</span>
+                            </a>
+                            <a class="cat-link" href="YOUR_LINKEDIN_URL" target="_blank" rel="noopener noreferrer">
+                                <img src="./images/linkedin.png" alt="">
+                                <span>LinkedIn</span>
+                            </a>
+                            <a class="cat-link" href="YOUR_HACKERRANK_URL" target="_blank" rel="noopener noreferrer">
+                                <img src="./images/hr.png" alt="">
+                                <span>HackerRank</span>
+                            </a>
+                            <a class="cat-link" href="YOUR_CODEFORCES_URL" target="_blank" rel="noopener noreferrer">
+                                <img src="./images/cf.png" alt="">
+                                <span>Codeforces</span>
+                            </a>
+                            <a class="cat-link" href="YOUR_LEETCODE_URL" target="_blank" rel="noopener noreferrer">
+                                <img src="./images/lc.png" alt="">
+                                <span>LeetCode</span>
+                            </a>
+                            <a class="cat-link" href="YOUR_INSTAGRAM_URL" target="_blank" rel="noopener noreferrer">
+                                <img src="./images/instagram.png" alt="">
+                                <span>Instagram</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Update-->
+        <div class="appwin" id="updateWindow" data-app="upd">
+            <div class="win-frame">
+                <div class="wintit">
+                    <div class="wintit-info">
+                        <img src="./images/upd.png" alt="browser">
+                        <span>Update</span>
+                    </div>
+                    <div class="winctrl">
+                        <button class="winbtn mini" type="button" title="Minimize" aria-label="Minimize">
+                        </button>
+                        <button class="winbtn max" type="button" title="Maximize" aria-label="Maximize">
+                        </button>
+                        <button class="winbtn cl" type="button" title="Close" aria-label="Close">
+                        </button>
+                    </div>
+                </div>
+                <div class="win-body">
+                    <div class="wincon updc">
+                        <div class="upd-heading">
+                            <div class="project-icon">
+                                <img src="./images/proj.png">
+                            </div>
+                            <div class="hdi">
+                                <h1>My Latest Work</h1>
+                                <p>See what I'm currently building.</p>
+                            </div>
+                        </div>
+                        <div class="updsep"></div>
+                        <div class="upd-featured">
+                            <div class="upd-project-icon">
+                                <img src="./images/lucid.png" alt="Lucid-o-Prism">
+                            </div>
+                            <div class="upd-project-info">
+                                <h2>Lucid-o-Prism</h2>
+                                <p>A personal portfolio inspired by Liquid Glass.</p>
+                                <div class="upd-status">
+                                    <span class="upd-status-dot"></span>
+                                    <span>In development</span>
+                                </div>
+                                <p class="upd-category">Web Development · UI/UX</p>
+                            </div>
+                        </div>
+                        <div class="upd-details">
+                            <h3>About this project</h3>
+                            <p>
+                                Exploring translucent surfaces, layered interfaces,
+                                and fluid animations in a personal portfolio.
+                            </p>
+                        </div>
+                        <div class="upd-footer">
+                            <p>
+                                Looking for something else?
+                                <a href="#" class="oct" id="openCatalog">Browse the Catalog</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Start Menu -->
+        <section class="start-menu" id="StartMenu" aria-hidden="true">
+            <div class="start-menubd">
+                <div class="start-menu-sidebar">
+                    <span>Windows XPortfolio</span>
+                </div>
+                <div class="start-menu-content">
+                    <button class="start-menu-item oct" title="A Catalog of my projects and socials">
+                        <img src="./images/cat.png" alt="">
+                        <span>Windows Catalog</span>
+                    </button>
+                    <button class="start-menu-item updb" title="Updates regarding my Latest project">
+                        <img src="./images/upd.png" alt="">
+                        <span>Windows Update</span>
+                    </button>
+                    <div class="start-menu-separator"></div>
+                    <div class="smitar">
+                        <div class="start-menu-item">
+                            <img src="./images/prg.png" alt="">
+                            <span>Programs</span>
+                        </div>
+                        <span class="smar"><img src="./images/arr.png"></span>
+                        <div class="smsb">
+                            <div class="smsbar">
+                                <div class="smsbit" id="">
+                                    <img src="./images/prgm.png" alt="">
+                                    <span>Accessories</span>
+                                </div>
+                                <span class="smar"><img src="./images/arr.png"></span>
+                                <div class="smssb">
+                                    <button class="smssbit" type="button" id="pW">
+                                        <img src="./images/Paint.png" alt="">
+                                        <span>Paint</span>
+                                    </button>
+                                    <button class="smssbit exW" type="button">
+                                        <img src="./images/exp.png" alt="">
+                                        <span>Windows Explorer</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="smsbar">
+                                <div class="smsbit" id="">
+                                    <img src="./images/prgm.png" alt="">
+                                    <span>Games</span>
+                                </div>
+                                <span class="smar"><img src="./images/arr.png"></span>
+                                <div class="smssb">
+                                    <button class="smssbit" type="button" id="msW">
+                                        <img src="./images/Minesweeper.png" alt="">
+                                        <span>Minesweeper</span>
+                                    </button>
+                                    <button class="smssbit" type="button" id="ftW">
+                                        <img src="./images/F2048.svg" alt="">
+                                        <span>2048</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="smsbar">
+                                <div class="smsbit" id="">
+                                    <img src="./images/prgm.png" alt="">
+                                    <span>Startup</span>
+                                </div>
+                                <span class="smar"><img src="./images/arr.png"></span>
+                                <div class="smssb">
+                                    <button class="smssbit" type="button" id="emp">
+                                        <span>(Empty)</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <button class="smsbit" id="brW">
+                                <img src="./images/bro.png" alt="">
+                                <span>Browser</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="smitar">
+                        <div class="start-menu-item">
+                            <img src="./images/rec.png" alt="">
+                            <span>Documents</span>
+                        </div>
+                        <span class="smar"><img src="./images/arr.png"></span>
+                        <div class="smsb">
+                            <button class="smsbit" id="doc" title="Browse my Projects and Repositories">
+                                <img src="./images/v13_8.png" alt="">
+                                <span>My Documents</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="smitar">
+                        <div class="start-menu-item">
+                            <img src="./images/stg.png" alt="">
+                            <span>Settings</span>
+                        </div>
+                        <span class="smar"><img src="./images/arr.png"></span>
+                        <div class="smsb">
+                            <button class="smsbit" id="set" title="Customize the appearance of Windows">
+                                <img src="./images/stg.png" alt="">
+                                <span>Control Panel</span>
+                            </button>
+                        </div>
+                    </div>
+                    <div class="smitar">
+                        <div class="start-menu-item">
+                            <img src="./images/se.png" alt="">
+                            <span>Search</span>
+                        </div>
+                        <span class="smar"><img src="./images/arr.png"></span>
+                        <div class="smsb">
+                            <button class="smsbit" id="web">
+                                <img src="./images/oti.png" alt="">
+                                <span>On the Internet...</span>
+                            </button>
+                        </div>
+                    </div>
+                    <button class="start-menu-item" id="hsW" title="Customize the appearance of Windows">
+                        <img src="./images/hlp.png" alt="">
+                        <span>Help & Support</span>
+                    </button>
+                    <div class="start-menu-separator"></div>
+                    <button class="start-menu-item" id="lo" title="Log off">
+                        <img src="./images/log.png" alt="">
+                        <span>Log Off user...</span>
+                    </button>
+                    <button class="start-menu-item" id="to" title="Exit the system">
+                        <img src="./images/std.png" alt="">
+                        <span>Turn Off Computer...</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Taskbar -->
+        <footer class="taskbar">
+            <button class="start-button" title="Click here to begin" aria-expanded="false" aria-controls="StartMenu">
+            </button>
+            <div class="running"></div>
+            <div class="taskbar-space"></div>
+
+            <div class="system-tray">
+                <span class="clock" id="clock">--:-- --</span>
+                <img src="./images/v16_3.png" alt="">
+            </div>
+        </footer>
+
+    </main>
+
+    <script src="script.js">
+    </script>
+</body>
+
+</html>
