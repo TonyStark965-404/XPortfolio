@@ -16,18 +16,18 @@ bigger and more unique variable names to cause less confusion :)-->
 
 <body>
     <!--Pre-Boot Prompt-->
-    <!--<div class="scrn" id="fsg">
+    <div class="scrn" id="fsg">
         <div class="bios-stg" id="bstage">
             <img class="bios-ico" src="./images/github-pfp.png" alt="">
-            <pre class="bios-txt">AXIS Modular BIOS v4.51PG, A Fluetro Systems Ally
+            <pre class="bios-txt">AXIS Modular BIOS v4.20PG, A Fluetro Systems Ally
 Copyright (C) 2008-2026, TonyStark965-404.
 
 AXIS Sys BIOS v.3.2.2
 
 
 
-Main Processor : Intel® Pentium® 4 @ 2.80GHz
-Memory Testing :  2097152K OK
+Main Processor : Intel® Pentium® 4 @ 1.40GHz
+Memory Testing :  1048576K OK
 
 Detecting Primary Master ... Virtual Hard Disk C:
 Detecting Primary Slave  ... None
@@ -40,24 +40,24 @@ Initializing USB Controllers ... Done
 
 Press &lt;F1&gt; to go full screen and continue</pre>
         </div>
-    </div>-->
-    <!--Boot Screen--><!--
+    </div>
+    <!--Boot Screen-->
     <div class="scrn hd" id="bts">
         <div class="bt-stg" id="bstage">
             <img class="bt-logo" src="./images/boot-logo.png" alt="">
             <div class="bt-bar">
                 <div class="bt-blks"><i></i><i></i><i></i></div>
             </div>
-            <div class="bt-cpy">Copyright © Microsoft Corporation</div>
-            <div class="bt-ms">Microsoft<sup>®</sup></div>
+            <div class="bt-cpy">TonyStark965-404 @ GitHub</div>
+            <div class="bt-ms"></div>
         </div>
-    </div>-->
-    <!--Welcome Screen--><!--
+    </div>
+    <!--Welcome Screen-->
     <div class="scrn hd" id="wls">
         <div class="wl-t"></div>
         <div class="wl-m"><span>welcome</span></div>
         <div class="wl-b"></div>
-    </div>-->
+    </div>
     <!--Logged off screen-->
     <div class="scrn hd" id="wl">
         <div class="wl-t"></div>
@@ -198,6 +198,84 @@ Press &lt;F1&gt; to go full screen and continue</pre>
                 </div>
             </div>
         </div>
+        <!--Calculator-->
+        <div class="appwin" id="calcWindow" data-app="calc">
+            <div class="win-frame">
+                <div class="wintit">
+                    <div class="wintit-info">
+                        <img src="./images/calc.png" alt="Calculator">
+                        <span>Calculator</span>
+                    </div>
+
+                    <div class="winctrl">
+                        <button class="winbtn mini" type="button" title="Minimize" aria-label="Minimize">
+                        </button>
+
+                        <button class="winbtn max" type="button" title="Maximize" aria-label="Maximize">
+                        </button>
+
+                        <button class="winbtn cl" type="button" title="Close" aria-label="Close">
+                        </button>
+                    </div>
+                </div>
+                <div class="win-body">
+                    <div class="wincon calcc">
+                        <div class="menu">
+                            <span>Edit</span>
+                            <span>View</span>
+                            <span>Help</span>
+                        </div>
+                        <div class="calc-disp" id="calcDisp">0.</div>
+                        <div class="calc-top">
+                            <div class="calc-mem" id="calcMem"></div>
+                            <button class="xpbtn r bs" type="button" data-k="bs">Backspace</button>
+                            <button class="xpbtn r wide" type="button" data-k="ce">CE</button>
+                            <button class="xpbtn r wide" type="button" data-k="c">C</button>
+                        </div>
+                        <div class="calc-pad">
+                            <div class="calc-row">
+                                <button class="xpbtn r mem" type="button" data-k="mc">MC</button>
+                                <button class="xpbtn b" type="button" data-k="7">7</button>
+                                <button class="xpbtn b" type="button" data-k="8">8</button>
+                                <button class="xpbtn b" type="button" data-k="9">9</button>
+                                <button class="xpbtn r" type="button" data-k="/">/</button>
+                                <button class="xpbtn b" type="button" data-k="sqrt">sqrt</button>
+                            </div>
+                        </div>
+                        <div class="calc-pad">
+                            <div class="calc-row">
+                                <button class="xpbtn r mem" type="button" data-k="mr">MR</button>
+                                <button class="xpbtn b" type="button" data-k="4">4</button>
+                                <button class="xpbtn b" type="button" data-k="5">5</button>
+                                <button class="xpbtn b" type="button" data-k="6">6</button>
+                                <button class="xpbtn r" type="button" data-k="*">*</button>
+                                <button class="xpbtn b" type="button" data-k="%">%</button>
+                            </div>
+                        </div>
+                        <div class="calc-pad">
+                            <div class="calc-row">
+                                <button class="xpbtn r mem" type="button" data-k="ms">MS</button>
+                                <button class="xpbtn b" type="button" data-k="1">1</button>
+                                <button class="xpbtn b" type="button" data-k="2">2</button>
+                                <button class="xpbtn b" type="button" data-k="3">3</button>
+                                <button class="xpbtn r" type="button" data-k="-">-</button>
+                                <button class="xpbtn b" type="button" data-k="inv">1/x</button>
+                            </div>
+                        </div>
+                        <div class="calc-pad">
+                            <div class="calc-row">
+                                <button class="xpbtn r mem" type="button" data-k="mp">M+</button>
+                                <button class="xpbtn b" type="button" data-k="0">0</button>
+                                <button class="xpbtn b" type="button" data-k="neg">+/-</button>
+                                <button class="xpbtn b" type="button" data-k=".">.</button>
+                                <button class="xpbtn r" type="button" data-k="+">+</button>
+                                <button class="xpbtn r" type="button" data-k="=">=</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
         <!--ARP-->
         <div class="appwin" id="arpWindow" data-app="arpro">
             <div class="win-frame">
@@ -221,10 +299,13 @@ Press &lt;F1&gt; to go full screen and continue</pre>
                 <div class="win-body">
                     <div class="wincon arp">
                         <aside class="arp-nav">
-                            <button class="arp-btn sel" type="button"><img src="./images/arpc.png">Change or Remove Programs</button>
+                            <button class="arp-btn sel" type="button"><img src="./images/arpc.png">Change or Remove
+                                Programs</button>
                             <button class="arp-btn" type="button"><img src="./images/arpa.png">Add New Programs</button>
-                            <button class="arp-btn" type="button"><img src="./images/arpco.png">Add/Remove Windows Components</button>
-                            <button class="arp-btn" type="button"><img src="./images/arpd.png">Set Program Access and Defaults</button>
+                            <button class="arp-btn" type="button"><img src="./images/arpco.png">Add/Remove Windows
+                                Components</button>
+                            <button class="arp-btn" type="button"><img src="./images/arpd.png">Set Program Access and
+                                Defaults</button>
                         </aside>
                         <section class="arp-main">
                             <div class="arp-bar">
@@ -243,43 +324,43 @@ Press &lt;F1&gt; to go full screen and continue</pre>
                                     <div class="arp-head">
                                         <img src="./images/Minesweeper.png" alt="">
                                         <span class="nm">Fluent Minesweeper</span>
-                                        <span class="sz">Size   <b>2.4MB</b></span>
+                                        <span class="sz">Size <b>2.4MB</b></span>
                                     </div>
                                 </div>
                                 <div class="arp-row">
                                     <div class="arp-head">
                                         <img src="./images/F2048.svg" alt="">
                                         <span class="nm">Fluent 2048</span>
-                                        <span class="sz">Size   <b>1.8MB</b></span>
+                                        <span class="sz">Size <b>1.8MB</b></span>
                                     </div>
                                 </div>
                                 <div class="arp-row">
                                     <div class="arp-head">
                                         <img src="./images/calc.png" alt="">
                                         <span class="nm">Calculator</span>
-                                        <span class="sz">Size   <b>769KB</b></span>
+                                        <span class="sz">Size <b>769KB</b></span>
                                     </div>
                                 </div>
                                 <div class="arp-row">
                                     <div class="arp-head">
                                         <img src="./images/fluetro.png" alt="">
                                         <span class="nm">Fluetro OS Extension</span>
-                                        <span class="sz">Size   <b>15.9MB</b></span>
+                                        <span class="sz">Size <b>15.9MB</b></span>
                                     </div>
                                 </div>
                             </div>
                             <div class="arp-row">
-                                    <div class="arp-head">
-                                        <img src="./images/bro2.png" alt="">
-                                        <span class="nm">Browser</span>
-                                        <span class="sz">Size   <b>15.9MB</b></span>
-                                    </div>
+                                <div class="arp-head">
+                                    <img src="./images/bro2.png" alt="">
+                                    <span class="nm">Browser</span>
+                                    <span class="sz">Size <b>15.9MB</b></span>
                                 </div>
                             </div>
-                        </section>
                     </div>
+                    </section>
                 </div>
             </div>
+        </div>
         </div>
         <!--Display Properties-->
         <div class="appwin" id="dispWindow" data-app="display">
@@ -384,14 +465,16 @@ Press &lt;F1&gt; to go full screen and continue</pre>
                                 <img class="sp-img" src="./images/sysmon.png" alt="">
                                 <div class="sp-text">
                                     <div class="h">System:</div>
-                                    <div>Microsoft Windows XPortfolio</div>
-                                    <div>Version 2002</div>
+                                    <div>Tony's Windows XPortfolio</div>
+                                    <div>Version 2026</div>
                                     <div>Service Pack 3</div>
                                     <div class="h g8">Registered to:</div>
                                     <div>Ansh</div>
-                                    <div class="g18">12345-678-9101112-13144</div>
+                                    <div class="g18">This is a faithful recreation built as a non-commercial portfolio
+                                        by TonyStark965-404 (Ansh) on GitHub and is not affiliated with Microsoft
+                                        Corporation. All Windows XP trademarks belong to Microsoft.</div>
                                     <div class="h g18">Computer:</div>
-                                    <div>Intel® Pentium® 4 @ 2.80GHz</div>
+                                    <div>Intel® Pentium® 4 @ 1.40GHz</div>
                                     <div>1.00 GB of RAM</div>
                                     <div>Physical Address Extension</div>
                                 </div>
@@ -403,6 +486,44 @@ Press &lt;F1&gt; to go full screen and continue</pre>
                             <button class="xpbtn" type="button" data-close>Cancel</button>
                             <button class="xpbtn" type="button" disabled>Apply</button>
                         </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Error window-->
+        <div class="appwin dlg" id="owWindow" data-app="system">
+            <div class="win-frame">
+                <div class="wintit">
+                    <div class="wintit-info">
+                        <span>Windows</span>
+                    </div>
+
+                    <div class="winctrl">
+                        <button class="winbtn help" type="button"
+                            title="The options in this window are purely visual and don't do anything"
+                            aria-label="Help">
+                        </button>
+                        <button class="winbtn cl" type="button" title="Close" aria-label="Close">
+                        </button>
+                    </div>
+                </div>
+                <div class="win-body">
+                    <div class="wincon dlgbody ow">
+                        <img class="ow-ico" src="./images/ow.png">
+                        <div class="ow-t" style="left:53px; top:9px">Windows cannot open this file</div>
+                        <div class="ow-t" style="left:53px; top:35px;">File</div>
+                        <div class="ow-t" id="owF" style="left:90px;top:35px"></div>
+                        <p class="ow-p">To open this file, Windows needs to know what program created it. Windows
+                            can go online to look it up automatically, or you can manually select from a list of
+                            programs on your computer.</p>
+                        <div class="ow-t" style="left:14px;top:114px;">What do you want to do?</div>
+                        <label class="ow-r" style="left:14px;top:138px"><input type="radio" name="owc" value="web"
+                                checked>Use the Web service to find the appropriate program</label>
+                        <label class="ow-r" style="left:14px;top:160px"><input type="radio" name="owc"
+                                value="list">Select the program from a list</label>
+                        <button class="xpbtn def" id="owOk" type="button" style="left:235px;top:197px;">OK</button>
+                        <button class="xpbtn def" id="owCancel" type="button"
+                            style="left:318px;top:197px;">Cancel</button>
                     </div>
                 </div>
             </div>
@@ -511,6 +632,37 @@ Press &lt;F1&gt; to go full screen and continue</pre>
                     <div class="wincon brc">
                         <iframe src="https://tonystark965-404.github.io/WebOS-Browser/" title="Browser" loading="lazy">
                         </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--Notepad-->
+        <div class="appwin" id="ntpWindow" data-app="note">
+            <div class="win-frame">
+                <div class="wintit">
+                    <div class="wintit-info">
+                        <img src="./images/note.png" alt="browser">
+                        <span>Notepad</span>
+                    </div>
+                    <div class="winctrl">
+                        <button class="winbtn mini" type="button" title="Minimize" aria-label="Minimize">
+                        </button>
+                        <button class="winbtn max" type="button" title="Maximize" aria-label="Maximize">
+                        </button>
+                        <button class="winbtn cl" type="button" title="Close" aria-label="Close">
+                        </button>
+                    </div>
+                </div>
+                <div class="win-body">
+                    <div class="wincon ntc">
+                        <div class="menu">
+                            <span>File</span>
+                            <span>Edit</span>
+                            <span>Format</span>
+                            <span>View</span>
+                            <span>Help</span>
+                        </div>
+                        <textarea class="npinp" spellcheck="false"></textarea>
                     </div>
                 </div>
             </div>
@@ -706,27 +858,38 @@ Press &lt;F1&gt; to go full screen and continue</pre>
                             </section>
                             <section class="hlpsec">
                                 <h2>Exploring My Work</h2>
-                                <p>
-                                    <strong>Windows Update</strong> highlights my latest project.
-                                    <strong>Windows Catalog</strong> contains links to my profiles
-                                    across the internet.
-                                </p>
-                                <p>
-                                    <strong>My Documents</strong> showcases completed
-                                    projects, while <strong>My Computer</strong> contains
-                                    what I'm actively working on/learning and repositories
-                                    I've contributed to in separate places.
-                                </p>
-                                <p>
-                                    The <strong>Recycle Bin</strong> contains projects
-                                    that have been cancelled or postponed.
-                                </p>
+                                <p><strong>Windows Update</strong> highlights my latest project, while <strong>Windows
+                                        Catalog</strong> contains links to my profiles across the internet.</p>
+                                <p><strong>My Documents</strong> showcases completed projects, while <strong>My
+                                        Computer</strong> contains what I'm actively working on, learning, and
+                                    contributing to through separate projects and repositories.</p>
+                                <p>The <strong>Recycle Bin</strong> contains projects that have been cancelled or
+                                    postponed.</p>
+                                <p>Inside Explorer, you can browse folders, inspect project files, and explore
+                                    repositories. Some locations also feature special screens and surprises.</p>
+                                <p><strong>Add or Remove Programs</strong> provides an overview of selected projects and
+                                    system applications, including descriptions, usage details, and source links where
+                                    available.</p>
+                                <p>The <strong>Address bar and the side bar</strong> in Windows Explorer work too, you can use those to
+                                    navigate, along with the Back and Forward Buttons.</p>
+                            </section>
+                            <section class="hlpsec">
+                                <h2>System Information &amp; Applications</h2>
+                                <p>Open <strong>View System Information</strong> to explore a visual overview of the
+                                    system. This is a demonstration and does not display live hardware or operating
+                                    system information from your computer.</p>
+                                <p><strong>Notepad</strong> lets you write and edit text, with your contents saved
+                                    automatically for your next visit.</p>
+                                <p><strong>Calculator</strong> provides basic arithmetic operations, memory functions,
+                                    and keyboard input.</p>
                             </section>
                             <section class="hlpsec">
                                 <h2>Personalizing your Desktop</h2>
-                                <p>Open <strong>Personalize</strong> from Settings in the Start menu to browse the
-                                    available wallpapers. Select one you like and click OK to change your desktop
-                                    background.</p>
+                                <p>Open <strong>Display Properties</strong> through the Control Panel in <strong>My
+                                        Computer</strong> or through <strong>Settings</strong> in the Start menu.</p>
+                                <p>Browse the available wallpapers, select one you like, and click <strong>OK</strong>
+                                    to apply it to your desktop. Your selected wallpaper and supported display settings
+                                    can persist between visits.</p>
                             </section>
                             <section class="hlpsec">
                                 <h2>About this Experience</h2>
@@ -901,9 +1064,17 @@ Press &lt;F1&gt; to go full screen and continue</pre>
                                 </div>
                                 <span class="smar"><img src="./images/arr.png"></span>
                                 <div class="smssb">
+                                    <button class="smssbit" type="button" id="cW">
+                                        <img src="./images/calc.png" alt="">
+                                        <span>Calculator</span>
+                                    </button>
                                     <button class="smssbit" type="button" id="pW">
                                         <img src="./images/Paint.png" alt="">
                                         <span>Paint</span>
+                                    </button>
+                                    <button class="smssbit" type="button" id="nW">
+                                        <img src="./images/note.png" alt="">
+                                        <span>Notepad</span>
                                     </button>
                                     <button class="smssbit exW" type="button">
                                         <img src="./images/exp.png" alt="">
@@ -941,7 +1112,7 @@ Press &lt;F1&gt; to go full screen and continue</pre>
                                 </div>
                             </div>
                             <button class="smsbit" id="brW">
-                                <img src="./images/bro.png" alt="">
+                                <img src="./images/bro2.png" alt="">
                                 <span>Browser</span>
                             </button>
                         </div>
@@ -985,7 +1156,7 @@ Press &lt;F1&gt; to go full screen and continue</pre>
                             </button>
                         </div>
                     </div>
-                    <button class="start-menu-item" id="hsW" title="Customize the appearance of Windows">
+                    <button class="start-menu-item" id="hsW" title="Learn about how this website works">
                         <img src="./images/hlp.png" alt="">
                         <span>Help & Support</span>
                     </button>
@@ -1009,6 +1180,16 @@ Press &lt;F1&gt; to go full screen and continue</pre>
             <div class="taskbar-space"></div>
 
             <div class="system-tray">
+                <img id="expand" src="./images/expand.png" alt="" title="Does nothing">
+                <div class="trh">
+                    <img src="./images/hlp.png" alt="HaS" id="trayHelp" title="Help & Support" role="button"
+                        tabindex="0">
+                    <div class="trabal" id="helbal" hidden>
+                        <button type="button" class="balcl" id="clhlbal" aria-label="Close notification">✖</button>
+                        <strong>Help & Support</strong>
+                        <p>Welcome! Learn how to explore this desktop and discover its features!</p>
+                    </div>
+                </div>
                 <span class="clock" id="clock">--:-- --</span>
                 <img src="./images/v16_3.png" alt="">
             </div>

@@ -10,6 +10,7 @@ body {
     width: 100%;
     height: 100%;
     margin: 0;
+    cursor: url("../cur/d.cur"), default;
 }
 
 body {
@@ -23,6 +24,7 @@ body {
 
 button {
     font: inherit;
+    cursor: url("../cur/d.cur"), default;
 }
 
 .desktop {
@@ -30,6 +32,7 @@ button {
     inset: 0;
     overflow: hidden;
     background-image: url("../images/v2_2.png");
+    background-color: #004e98;
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -60,7 +63,7 @@ button {
     min-height: 64px;
     padding: 4px 2px;
 
-    color: #fff;
+    color: white;
     font-family: Tahoma, Arial, sans-serif;
     font-size: 11px;
     text-align: center;
@@ -69,7 +72,7 @@ button {
     background: transparent;
     border: 1px solid transparent;
     border-radius: 2px;
-    cursor: pointer;
+    cursor: url("../cur/d.cur"), default;
 }
 
 
@@ -82,14 +85,14 @@ button {
 .desktop-icon span {
     display: inline-block;
     padding: 1px 3px;
-    color: #fff;
+    color: white;
     background: transparent;
     border: 1px dotted transparent;
-    text-shadow: 1px 1px 2px #000;
+    text-shadow: 1px 1px 2px black;
 }
 
 .desktop-icon:focus span {
-    color: #fff;
+    color: white;
     background: #316AC5;
     text-shadow: none;
 }
@@ -112,7 +115,7 @@ button {
 }
 
 .desktop-icon:focus-visible {
-    outline: 1px dotted #fff;
+    outline: 1px dotted white;
     outline-offset: -3px;
 }
 
@@ -143,7 +146,7 @@ button {
     background: transparent;
     background-image: url(../images/v5_58.png);
     border: 0;
-    cursor: pointer;
+    cursor: url("../cur/d.cur"), default;
 }
 
 .start-button:hover {
@@ -164,27 +167,31 @@ button {
     position: relative;
     display: flex;
     align-items: center;
-    flex: 0 0 74px;
-
+    flex: 0 0 104px;
     height: 30px;
 }
 
-.system-tray img {
+.system-tray>img {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 0;
     display: block;
-    width: 74px;
+    width: 104px;
     height: 30px;
     object-fit: fill;
+    pointer-events: none;
 }
 
 .clock {
+    vertical-align: center;
+    margin-left: 12px;
     position: absolute;
     inset: 0;
     z-index: 1;
-
     display: flex;
     align-items: center;
     justify-content: center;
-
     color: white;
     font-family: Verdana, sans-serif;
     font-size: 11px;
@@ -210,7 +217,7 @@ button {
     border-radius: 0;
     font-family: Tahoma, Arial, sans-serif;
     font-size: 11px;
-    color: #000;
+    color: black;
     transition: opacity 100ms ease, visibility 100ms ease;
     opacity: 0;
     visibility: hidden;
@@ -230,8 +237,8 @@ button {
     align-items: flex-end;
     justify-content: center;
     overflow: hidden;
-    background: linear-gradient(to bottom, #000 0%, #000 40%, #0000c8 100%);
-    color: #fff;
+    background: linear-gradient(to bottom, black 0%, black 40%, #0000c8 100%);
+    color: white;
 }
 
 .start-menu-sidebar span {
@@ -281,7 +288,7 @@ button {
     font-size: 11px;
     line-height: 1.15;
     text-align: left;
-    cursor: default;
+    cursor: url("../cur/d.cur"), default;
 }
 
 .start-menu-item img {
@@ -302,7 +309,7 @@ button {
 .smitar:hover,
 .start-menu-item:focus-visible {
     background: #316ac5;
-    color: #fff;
+    color: white;
     outline: none;
 }
 
@@ -346,7 +353,7 @@ button {
     min-width: 180px;
     width: auto;
     padding: 1px;
-    background-color: #fff;
+    background-color: white;
     border: 1px solid #646464;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
     z-index: 1002;
@@ -375,7 +382,7 @@ button {
     font-family: inherit;
     font-size: inherit;
     text-align: left;
-    cursor: default;
+    cursor: url("../cur/d.cur"), default;
 }
 
 .smsbit:hover,
@@ -385,7 +392,7 @@ button {
 .smssbit:hover,
 .smssbit:focus-visible {
     background: #316ac5;
-    color: #fff;
+    color: white;
     outline: none;
 }
 
@@ -416,7 +423,7 @@ button {
     font-family: inherit;
     font-size: inherit;
     text-align: left;
-    cursor: default;
+    cursor: url("../cur/d.cur"), default;
 }
 
 .smsbar .smsbit {
@@ -552,7 +559,7 @@ button {
     display: flex;
     align-items: center;
     justify-content: center;
-    cursor: pointer;
+    cursor: url("../cur/d.cur"), default;
 }
 
 .winbtn:active,
@@ -672,7 +679,7 @@ button {
     min-width: 180px;
     width: auto;
     padding: 1px;
-    background-color: #fff;
+    background-color: white;
     border: 1px solid #646464;
     box-shadow: 0 2px 5px rgba(0, 0, 0, 0.25);
 }
@@ -700,7 +707,7 @@ button {
     font-family: inherit;
     font-size: inherit;
     text-align: left;
-    cursor: default;
+    cursor: url("../cur/d.cur"), default;
 }
 
 #emp {
@@ -735,7 +742,7 @@ button {
     font-family: inherit;
     font-size: inherit;
     text-align: left;
-    cursor: default;
+    cursor: url("../cur/d.cur"), default;
     box-shadow: inset 1px 1px #6c9de4;
     opacity: 0;
     visibility: hidden;
@@ -942,27 +949,6 @@ button {
     line-height: 1.6;
 }
 
-.upd-view {
-    display: block;
-    margin-left: auto;
-    padding: 6px 18px;
-    font: inherit;
-    font-size: 12px;
-    color: inherit;
-    cursor: pointer;
-    background: #e8f0fa;
-    border: 1px solid #8ba9cb;
-    border-radius: 3px;
-}
-
-.upd-view:hover {
-    filter: brightness(0.96);
-}
-
-.upd-view:active {
-    filter: brightness(0.9);
-}
-
 .upd-footer {
     padding-top: 12px;
     border-top: 1px solid #b8c8d8;
@@ -978,7 +964,11 @@ button {
     margin-left: 4px;
     color: #0759a5;
     text-decoration: underline;
-    cursor: pointer;
+    cursor: url("../cur/p.cur"), pointer;
+}
+
+.upd-footer a:hover {
+    filter: brightness(1.2);
 }
 
 .upd-status-dot {
@@ -1128,7 +1118,7 @@ button {
     min-height: 0;
     overflow: hidden;
     background: #ece9d8;
-    color: #000;
+    color: black;
     font: 11px Tahoma, 'Segoe UI', sans-serif;
 }
 
@@ -1140,10 +1130,12 @@ button {
 
 .exp button {
     font: inherit;
-    cursor: default;
+    cursor: url("../cur/d.cur"), default;
 }
 
-.exp .menu {
+.exp .menu,
+.calcc .menu,
+.ntc .menu {
     display: flex;
     align-items: center;
     flex-shrink: 0;
@@ -1153,14 +1145,18 @@ button {
     border-bottom: 1px solid #d6d2c2;
 }
 
-.exp .menu span {
+.exp .menu span,
+.calcc .menu span,
+.ntc .menu span {
     padding: 3px 7px;
-    color: #000;
+    color: black;
 }
 
-.exp .menu span:hover {
+.exp .menu span:hover,
+.calcc .menu span:hover,
+.ntc .menu span:hover {
     background: #316ac5;
-    color: #fff;
+    color: white;
 }
 
 .exp .menu::after {
@@ -1169,7 +1165,7 @@ button {
     width: 40px;
     height: 100%;
     border-left: 1px solid #aca899;
-    background: #fff center / 20px no-repeat url(../images/XPl.png);
+    background: white center / 20px no-repeat url(../images/XPl.png);
 }
 
 .exp .tb {
@@ -1195,7 +1191,7 @@ button {
     min-width: 0;
     margin: 0;
     padding: 0 6px;
-    color: #000;
+    color: black;
     white-space: nowrap;
     background: transparent;
     border: 1px solid transparent;
@@ -1205,7 +1201,7 @@ button {
 
 .exp .tb button:hover {
     border-color: #b5b2a0;
-    background: linear-gradient(#fff, #e3e1d1);
+    background: linear-gradient(white, #e3e1d1);
 }
 
 .exp .tb button:active,
@@ -1215,7 +1211,7 @@ button {
 }
 
 .exp .tb button:focus-visible {
-    outline: 1px dotted #000;
+    outline: 1px dotted black;
     outline-offset: -4px;
 }
 
@@ -1248,7 +1244,7 @@ button {
     content: "";
     border-left: 3px solid transparent;
     border-right: 3px solid transparent;
-    border-top: 3px solid #000;
+    border-top: 3px solid black;
 }
 
 .exp .tb button[title="Forward"] .smar {
@@ -1289,12 +1285,13 @@ button {
     gap: 5px;
     padding: 2px 4px 2px 6px;
     background: #ece9d8;
-    border-top: 1px solid #fff;
+    border-top: 1px solid white;
     border-bottom: 1px solid #aca899;
 }
 
 .exp .adr label {
     color: #6d6b62;
+    cursor: url("../cur/d.cur"), default;
 }
 
 .exp .adbr {
@@ -1305,7 +1302,7 @@ button {
     height: 21px;
     gap: 3px;
     padding: 0 0 0 3px;
-    background: #fff;
+    background: white;
     border: 1px solid #7f9db9;
 }
 
@@ -1324,8 +1321,9 @@ button {
     border: 0;
     outline: 0;
     background: transparent;
-    color: #000;
+    color: black;
     font: inherit;
+    cursor: url("../cur/t.cur"), text;
 }
 
 .exp #drpdwn {
@@ -1337,7 +1335,7 @@ button {
     align-items: center;
     justify-content: center;
     border: 0;
-    border-left: 1px solid #fff;
+    border-left: 1px solid white;
     background: url(../images/dropdown.svg);
 }
 
@@ -1359,7 +1357,7 @@ button {
     border: 1px solid transparent;
     border-radius: 3px;
     background: transparent;
-    color: #000;
+    color: black;
 }
 
 .exp #go img {
@@ -1370,7 +1368,7 @@ button {
 
 .exp #go:hover {
     border-color: #b5b2a0;
-    background: linear-gradient(#fff, #e3e1d1);
+    background: linear-gradient(white, #e3e1d1);
 }
 
 .exp .stuff {
@@ -1408,7 +1406,7 @@ button {
     margin: 0;
     padding: 0 28px 0 10px;
     border-radius: 6px 6px 0 0;
-    background: linear-gradient(90deg, #fff 0%, #c6d3f7 100%);
+    background: linear-gradient(90deg, white 0%, #c6d3f7 100%);
     color: #215dc6;
     font-size: 11px;
     font-weight: bold;
@@ -1427,7 +1425,7 @@ button {
 
 .exp .grp h3:hover {
     color: #428eff;
-    cursor: pointer;
+    cursor: url("../cur/p.cur"), pointer;
 }
 
 .exp .grp h3:hover::after {
@@ -1437,7 +1435,7 @@ button {
 .exp .grpcon {
     padding: 8px 10px 4px;
     background: #d6dff7;
-    border: 1px solid #fff;
+    border: 1px solid white;
     border-top: 0;
     line-height: 15px;
 }
@@ -1454,7 +1452,7 @@ button {
     color: #215dc6;
     text-align: left;
     overflow-wrap: anywhere;
-    cursor: pointer;
+    cursor: url("../cur/p.cur"), pointer;
 }
 
 .exp .grpcon button img {
@@ -1473,7 +1471,7 @@ button {
 }
 
 .exp .grpcon button:focus-visible {
-    outline: 1px dotted #000;
+    outline: 1px dotted black;
     outline-offset: 1px;
 }
 
@@ -1483,14 +1481,14 @@ button {
 
 .exp #details h3 {
     margin: 0 0 2px;
-    color: #000;
+    color: black;
     font-size: 11px;
     font-weight: bold;
 }
 
 .exp #details p {
     margin: 0;
-    color: #000;
+    color: black;
     line-height: 15px;
 }
 
@@ -1500,7 +1498,7 @@ button {
     min-height: 0;
     padding: 4px 12px 12px;
     overflow: auto;
-    background: #fff;
+    background: white;
 }
 
 .exp .category {
@@ -1512,8 +1510,8 @@ button {
     padding: 4px 0 4px;
     font-size: 11px;
     font-weight: bold;
-    color: #000;
-    background: linear-gradient(90deg, #3d95ff, #fff 55%) bottom / 100% 1px no-repeat;
+    color: black;
+    background: linear-gradient(90deg, #3d95ff, white 55%) bottom / 100% 1px no-repeat;
     margin-left: -12px;
 }
 
@@ -1534,7 +1532,7 @@ button {
     padding: 3px;
     border: 0;
     background: transparent;
-    color: #000;
+    color: black;
     text-align: left;
 }
 
@@ -1559,7 +1557,7 @@ button {
 .exp .item:focus span,
 .exp .item.sel span {
     background: #316ac5;
-    color: #fff;
+    color: white;
 }
 
 .exp .item:focus img {
@@ -1574,7 +1572,7 @@ button {
     padding: 0;
     background: #ece9d8;
     border-top: 1px solid #aca899;
-    color: #000;
+    color: black;
 }
 
 .exp #cnt,
@@ -1590,7 +1588,7 @@ button {
 .exp #cnt {
     flex: 1;
     border-right: 1px solid #aca899;
-    box-shadow: 1px 0 #fff;
+    box-shadow: 1px 0 white;
 }
 
 .exp #sel {
@@ -1598,7 +1596,7 @@ button {
     margin-right: 14px;
     overflow: hidden;
     text-overflow: ellipsis;
-    border-left: 1px solid #fff;
+    border-left: 1px solid white;
 }
 
 .exp ::-webkit-scrollbar {
@@ -1615,7 +1613,7 @@ button {
 }
 
 .exp ::-webkit-scrollbar-thumb {
-    border: 1px solid #fff;
+    border: 1px solid white;
     border-radius: 3px;
     background: linear-gradient(90deg, #c9d9fc, #b3c8f8 50%, #a2baf4);
     box-shadow: inset 0 0 0 1px #8aa4e8;
@@ -1625,7 +1623,7 @@ button {
     display: block;
     width: 17px;
     height: 17px;
-    border: 1px solid #fff;
+    border: 1px solid white;
     border-radius: 3px;
     background-color: #c1d2f9;
     background-repeat: no-repeat;
@@ -1700,12 +1698,12 @@ button {
 
 .exp #sys.c h3.tasks {
     background: linear-gradient(90deg, #0c4fd8 0%, #2f6fe6 70%, #3f82ee 100%);
-    color: #fff;
+    color: white;
 }
 
 .exp #sys.c h3.tasks:hover {
     color: #428eff;
-    cursor: pointer;
+    cursor: url("../cur/p.cur"), pointer;
 }
 
 .exp #sys.c h3.tasks::after {
@@ -1728,7 +1726,7 @@ button {
     padding: 20px 13px 0;
     overflow: hidden;
     background: linear-gradient(180deg, #6a78db 0%, #6574d8 100%);
-    color: #fff;
+    color: white;
 }
 
 .exp .main.hidden-view h1 {
@@ -1742,7 +1740,7 @@ button {
     margin: 0 0 18px;
     max-width: 820px;
     font: 18px/1.3 'Franklin Gothic Medium', 'Trebuchet MS', Arial, sans-serif;
-    color: #fff;
+    color: white;
 }
 
 .exp .main.hidden-view .showlink {
@@ -1750,10 +1748,10 @@ button {
     padding: 0;
     border: 0;
     background: transparent;
-    color: #fff;
+    color: white;
     font: bold 11px 'Trebuchet MS', Tahoma, sans-serif;
     text-align: left;
-    cursor: pointer;
+    cursor: url("../cur/p.cur"), pointer;
 }
 
 .exp .main.hidden-view .showlink:hover {
@@ -1776,9 +1774,9 @@ button {
     z-index: 9999;
     display: flex;
     flex-direction: column;
-    background: #000;
+    background: black;
     overflow: hidden;
-    cursor: default;
+    cursor: url("../cur/d.cur"), default;
     opacity: 1;
     visibility: visible;
     pointer-events: all;
@@ -1794,7 +1792,8 @@ button {
 #fsg {
     align-items: center;
     justify-content: center;
-    background: #000;
+    background: black;
+    cursor: none;
 }
 
 .bios-stg {
@@ -1804,7 +1803,7 @@ button {
     height: 622px;
     transform: scale(var(--s, 1));
     transform-origin: center;
-    background: #000;
+    background: black;
 }
 
 .bios-txt {
@@ -1840,7 +1839,7 @@ button {
     height: 480px;
     transform: scale(var(--s, 1));
     transform-origin: center;
-    background: #000;
+    background: black;
 }
 
 .bt-logo {
@@ -1900,7 +1899,7 @@ button {
     position: absolute;
     left: 21px;
     top: 447px;
-    color: #fff;
+    color: white;
     font: 12px Arial, sans-serif;
 }
 
@@ -1908,7 +1907,7 @@ button {
     position: absolute;
     right: 21px;
     top: 444px;
-    color: #fff;
+    color: white;
     font: italic 900 17px 'Franklin Gothic Heavy', 'Arial Black', Arial, sans-serif;
     letter-spacing: -.5px;
 }
@@ -2011,7 +2010,7 @@ button {
     justify-content: space-between;
     padding: 0 6px 0 11px;
     background: #00309c;
-    color: #fff;
+    color: white;
     font: 19px 'Franklin Gothic Medium', 'Trebuchet MS', Arial, sans-serif;
 }
 
@@ -2049,9 +2048,9 @@ button {
     padding: 0;
     border: 0;
     background: transparent;
-    color: #fff;
+    color: white;
     font: bold 11px Tahoma, 'Noto Sans', sans-serif;
-    cursor: default;
+    cursor: url("../cur/d.cur"), default;
 }
 
 .xpdlg.two .opt {
@@ -2065,7 +2064,7 @@ button {
 }
 
 .opt:hover:not(:disabled) img {
-    filter: brightness(1.15) drop-shadow(0 0 3px #fff);
+    filter: brightness(1.15) drop-shadow(0 0 3px white);
 }
 
 .opt:active:not(:disabled) img {
@@ -2081,7 +2080,7 @@ button {
 }
 
 .opt:focus-visible {
-    outline: 1px dotted #fff;
+    outline: 1px dotted white;
     outline-offset: 2px;
 }
 
@@ -2098,20 +2097,22 @@ button {
     width: 58px;
     height: 21px;
     padding: 0;
-    color: #000;
+    color: black;
     font: 11px Tahoma, 'Noto Sans', sans-serif;
-    background: linear-gradient(180deg, #fff 0%, #ecebe5 86%, #d8d0c4 100%);
+    background: linear-gradient(180deg, white 0%, #ecebe5 86%, #d8d0c4 100%);
     border: 1px solid #003c74;
     border-radius: 3px;
     box-shadow: inset 0 0 0 2px #a9c2f0;
 }
 
-.xpbtn:hover,.arp .xpbtn:hover {
-    box-shadow: inset -1px 1px #fff0cf, inset 1px 2px #fdd889, inset -2px 2px #fbc761, inset 2px -2px #e5a01a;
+.xpbtn:hover,
+.arp .xpbtn:hover {
+    box-shadow: inset -1px 1px #fff0cf, inset 1px 2px #fdd889, inset -2px 2px #fbc761, inset 2px -2px #e5a01a !important;
 }
 
-.xpbtn:active,.arp .xpbtn:active {
-    background: linear-gradient(180deg, #cdcac3 0%, #e3e3db 8%, #e5e5de 94%, #f2f2f1 100%);
+.xpbtn:active,
+.arp .xpbtn:active {
+    background: linear-gradient(180deg, #cdcac3 0%, #e3e3db 8%, #e5e5de 94%, #f2f2f1 100%) !important;
     box-shadow: none;
 }
 
@@ -2120,7 +2121,7 @@ button {
     border: 1px solid transparent;
 }
 
-.opt.dis,.xpbtn.dis {
+.xpbtn.dis {
     color: #aca899;
     background: #f4f4f0;
     border-color: #c9c7ba;
@@ -2152,7 +2153,7 @@ button {
     display: flex;
     align-items: flex-start;
     gap: 4px;
-    color: #fff;
+    color: white;
 }
 
 .wl-logo {
@@ -2169,8 +2170,9 @@ button {
 
 .wl-hint {
     margin: 10px 0 0;
-    color: #fff;
+    color: white;
     font: 14px/1.3 Tahoma, sans-serif;
+    text-shadow: none;
 }
 
 .wl-div {
@@ -2196,10 +2198,10 @@ button {
     border: 1px solid transparent;
     border-radius: 6px;
     background: transparent;
-    color: #fff;
+    color: white;
     font: 18px/1.2 Tahoma, sans-serif;
     text-align: left;
-    cursor: pointer;
+    cursor: url("../cur/p.cur"), pointer;
 }
 
 .wl-user:hover,
@@ -2216,7 +2218,7 @@ button {
     width: 52px;
     height: 52px;
     object-fit: cover;
-    border: 2px solid #fff;
+    border: 2px solid white;
     border-radius: 4px;
     box-shadow: 0 2px 6px rgba(0, 0, 0, .4);
 }
@@ -2235,9 +2237,9 @@ button {
     padding: 4px 8px;
     border: 0;
     background: transparent;
-    color: #fff;
+    color: white;
     font: 13px/1.2 Tahoma, sans-serif;
-    cursor: pointer;
+    cursor: url("../cur/p.cur"), pointer;
 }
 
 .wl-off:hover {
@@ -2251,7 +2253,7 @@ button {
     width: 20px;
     height: 20px;
     border-radius: 3px;
-    color: #fff;
+    color: white;
     font-size: 13px;
     box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .45);
 }
@@ -2336,9 +2338,10 @@ button {
 #lf .lgof,
 #sf .lgof {
     margin: 0;
-    color: #fff;
-    font: 14px/1.2 Tahoma, 'Trebuchet MS', sans-serif;
+    color: white;
+    font: 16px/1.2 Tahoma, 'Trebuchet MS', sans-serif;
     white-space: nowrap;
+    text-shadow: none;
 }
 
 #blnk {
@@ -2350,7 +2353,8 @@ button {
 }
 
 .winbtn[aria-label=Help] {
-    background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -0.5 21 21' shape-rendering='crispEdges'%3E%3Cpath stroke='%23b5c6ef' d='M1 0h1m17 0h1M0 1h1m19 0h1M0 19h1m19 0h1M1 20h1m17 0h1'/%3E%3Cpath stroke='%23f4f6fd' d='M2 0h1m17 2h1M0 18h1m17 2h1'/%3E%3Cpath stroke='%23fff' d='M3 0h16M0 2h1M0 3h1m19 0h1M0 4h1m8 0h3m8 0h1M0 5h1m7 0h1m3 0h1m7 0h1M0 6h1m6 0h1m5 0h1m6 0h1M0 7h1m12 0h1m6 0h1M0 8h1m12 0h1m6 0h1M0 9h1m12 0h1m6 0h1M0 10h1m10 0h2m7 0h1M0 11h1m9 0h1m9 0h1M0 12h1m9 0h1m9 0h1M0 13h1m19 0h1M0 14h1m19 0h1M0 15h1m9 0h1m9 0h1M0 16h1m9 0h1m9 0h1M0 17h1m19 0h1m-1 1h1M2 20h16'/%3E%3Cpath stroke='%23dce5fd' d='M1 1h1'/%3E%3Cpath stroke='%23739af8' d='M2 1h1'/%3E%3Cpath stroke='%23608cf7' d='M3 1h1M2 8h1'/%3E%3Cpath stroke='%235584f6' d='M4 1h1'/%3E%3Cpath stroke='%234d7ef6' d='M5 1h1M1 6h1m5 4h1'/%3E%3Cpath stroke='%23487af5' d='M6 1h1'/%3E%3Cpath stroke='%234276f5' d='M7 1h1M3 14h1'/%3E%3Cpath stroke='%234478f5' d='M8 1h1m5 3h1M2 12h1'/%3E%3Cpath stroke='%233e73f5' d='M9 1h2'/%3E%3Cpath stroke='%233b71f5' d='M11 1h2'/%3E%3Cpath stroke='%23336cf4' d='M13 1h2'/%3E%3Cpath stroke='%23306af4' d='M15 1h1'/%3E%3Cpath stroke='%232864f4' d='M16 1h1'/%3E%3Cpath stroke='%231f5def' d='M17 1h1'/%3E%3Cpath stroke='%233467e0' d='M18 1h1'/%3E%3Cpath stroke='%23d2dbf2' d='M19 1h1'/%3E%3Cpath stroke='%23769cf8' d='M1 2h1'/%3E%3Cpath stroke='%2390aff9' d='M2 2h1'/%3E%3Cpath stroke='%2394b2f9' d='M3 2h1'/%3E%3Cpath stroke='%2385a7f8' d='M4 2h1'/%3E%3Cpath stroke='%23759cf8' d='M5 2h1'/%3E%3Cpath stroke='%236e97f8' d='M6 2h1M2 6h1'/%3E%3Cpath stroke='%236892f7' d='M7 2h1'/%3E%3Cpath stroke='%236690f7' d='M8 2h1'/%3E%3Cpath stroke='%23628ef7' d='M9 2h1m0 1h1'/%3E%3Cpath stroke='%235f8cf7' d='M10 2h1'/%3E%3Cpath stroke='%235e8bf7' d='M11 2h1'/%3E%3Cpath stroke='%235988f6' d='M12 2h1'/%3E%3Cpath stroke='%235685f6' d='M13 2h1'/%3E%3Cpath stroke='%235082f6' d='M14 2h1'/%3E%3Cpath stroke='%23497cf5' d='M15 2h1'/%3E%3Cpath stroke='%233f75f5' d='M16 2h1m-2 2h1'/%3E%3Cpath stroke='%23326bf2' d='M17 2h1'/%3E%3Cpath stroke='%23235ce3' d='M18 2h1'/%3E%3Cpath stroke='%23305cc5' d='M19 2h1'/%3E%3Cpath stroke='%236590f7' d='M1 3h1'/%3E%3Cpath stroke='%2397b4f9' d='M2 3h1'/%3E%3Cpath stroke='%239ab7fa' d='M3 3h1'/%3E%3Cpath stroke='%2389aaf9' d='M4 3h1M2 4h1'/%3E%3Cpath stroke='%237aa0f8' d='M5 3h1'/%3E%3Cpath stroke='%23729af8' d='M6 3h1'/%3E%3Cpath stroke='%236d95f8' d='M7 3h1'/%3E%3Cpath stroke='%236892f8' d='M8 3h1M2 7h1'/%3E%3Cpath stroke='%23658ff7' d='M9 3h1'/%3E%3Cpath stroke='%23618df7' d='M11 3h1'/%3E%3Cpath stroke='%235d8af7' d='M12 3h1M3 9h1'/%3E%3Cpath stroke='%235987f6' d='M13 3h1M2 9h1'/%3E%3Cpath stroke='%235283f6' d='M14 3h1'/%3E%3Cpath stroke='%234c7ef6' d='M15 3h1M5 14h1'/%3E%3Cpath stroke='%234377f5' d='M16 3h1'/%3E%3Cpath stroke='%23376ef2' d='M17 3h1'/%3E%3Cpath stroke='%23285fe3' d='M18 3h1'/%3E%3Cpath stroke='%231546b9' d='M19 3h1'/%3E%3Cpath stroke='%235886f6' d='M1 4h1'/%3E%3Cpath stroke='%238dadf9' d='M3 4h1'/%3E%3Cpath stroke='%237fa3f8' d='M4 4h1'/%3E%3Cpath stroke='%237199f8' d='M5 4h1M4 5h1'/%3E%3Cpath stroke='%236a93f8' d='M6 4h1M4 6h1M3 7h1'/%3E%3Cpath stroke='%2392aff9' d='M7 4h1'/%3E%3Cpath stroke='%23e1e9fd' d='M8 4h1'/%3E%3Cpath stroke='%23e0e8fd' d='M12 4h1'/%3E%3Cpath stroke='%2381a4f8' d='M13 4h1'/%3E%3Cpath stroke='%233a72f4' d='M16 4h1'/%3E%3Cpath stroke='%23346cf2' d='M17 4h1'/%3E%3Cpath stroke='%232a61e3' d='M18 4h1'/%3E%3Cpath stroke='%231848bb' d='M19 4h1'/%3E%3Cpath stroke='%235282f6' d='M1 5h1m4 6h1m-3 1h1'/%3E%3Cpath stroke='%23799ff8' d='M2 5h1'/%3E%3Cpath stroke='%237ca1f8' d='M3 5h1'/%3E%3Cpath stroke='%236791f8' d='M5 5h1'/%3E%3Cpath stroke='%238eacf9' d='M6 5h1'/%3E%3Cpath stroke='%23f3f6fe' d='M7 5h1'/%3E%3Cpath stroke='%23d8e2fd' d='M9 5h1'/%3E%3Cpath stroke='%23cfdcfc' d='M10 5h1'/%3E%3Cpath stroke='%23ecf1fe' d='M11 5h1'/%3E%3Cpath stroke='%23eff4fe' d='M13 5h1'/%3E%3Cpath stroke='%23749af7' d='M14 5h1'/%3E%3Cpath stroke='%23326cf4' d='M15 5h1'/%3E%3Cpath stroke='%23316bf4' d='M16 5h1M3 16h1'/%3E%3Cpath stroke='%233069f1' d='M17 5h1'/%3E%3Cpath stroke='%232c62e4' d='M18 5h1'/%3E%3Cpath stroke='%231d4cbc' d='M19 5h1m-1 1h1'/%3E%3Cpath stroke='%237099f8' d='M3 6h1'/%3E%3Cpath stroke='%23628cf8' d='M5 6h1'/%3E%3Cpath stroke='%23d3dffd' d='M6 6h1'/%3E%3Cpath stroke='%23b2c6fb' d='M8 6h1'/%3E%3Cpath stroke='%234777f6' d='M9 6h1'/%3E%3Cpath stroke='%234072f5' d='M10 6h1'/%3E%3Cpath stroke='%234a7bf6' d='M11 6h1'/%3E%3Cpath stroke='%23c8d7fc' d='M12 6h1'/%3E%3Cpath stroke='%23c6d6fc' d='M14 6h1'/%3E%3Cpath stroke='%232c69f5' d='M15 6h1'/%3E%3Cpath stroke='%232d69f5' d='M16 6h1'/%3E%3Cpath stroke='%232e69f2' d='M17 6h1'/%3E%3Cpath stroke='%232c63e5' d='M18 6h1'/%3E%3Cpath stroke='%234679f5' d='M1 7h1M1 8h1'/%3E%3Cpath stroke='%23658ff8' d='M4 7h1'/%3E%3Cpath stroke='%235e89f7' d='M5 7h1'/%3E%3Cpath stroke='%23e6edfe' d='M6 7h1'/%3E%3Cpath stroke='%23e5ecfe' d='M7 7h1'/%3E%3Cpath stroke='%235a85f7' d='M8 7h1'/%3E%3Cpath stroke='%234375f5' d='M9 7h1'/%3E%3Cpath stroke='%233d71f5' d='M10 7h1'/%3E%3Cpath stroke='%23366ef4' d='M11 7h1M2 14h1'/%3E%3Cpath stroke='%236c97f8' d='M12 7h1'/%3E%3Cpath stroke='%23cfddfd' d='M14 7h1'/%3E%3Cpath stroke='%232766f5' d='M15 7h1'/%3E%3Cpath stroke='%232a68f5' d='M16 7h1'/%3E%3Cpath stroke='%232c69f2' d='M17 7h1'/%3E%3Cpath stroke='%232a62e4' d='M18 7h1'/%3E%3Cpath stroke='%231c4cbd' d='M19 7h1'/%3E%3Cpath stroke='%23628df8' d='M3 8h1'/%3E%3Cpath stroke='%23608bf7' d='M4 8h1'/%3E%3Cpath stroke='%235b87f7' d='M5 8h1'/%3E%3Cpath stroke='%235482f7' d='M6 8h1'/%3E%3Cpath stroke='%234e7cf6' d='M7 8h1'/%3E%3Cpath stroke='%234778f6' d='M8 8h1'/%3E%3Cpath stroke='%234174f5' d='M9 8h1'/%3E%3Cpath stroke='%233a71f5' d='M10 8h1'/%3E%3Cpath stroke='%23346ef4' d='M11 8h1'/%3E%3Cpath stroke='%2385a9f9' d='M12 8h1'/%3E%3Cpath stroke='%23cbdbfd' d='M14 8h1'/%3E%3Cpath stroke='%232266f5' d='M15 8h1'/%3E%3Cpath stroke='%232567f5' d='M16 8h1'/%3E%3Cpath stroke='%232968f2' d='M17 8h1'/%3E%3Cpath stroke='%232963e4' d='M18 8h1'/%3E%3Cpath stroke='%231b4bbd' d='M19 8h1'/%3E%3Cpath stroke='%233c72f4' d='M1 9h1'/%3E%3Cpath stroke='%235d89f7' d='M4 9h1'/%3E%3Cpath stroke='%235986f7' d='M5 9h1m-2 1h1'/%3E%3Cpath stroke='%235381f6' d='M6 9h1'/%3E%3Cpath stroke='%234e7ef6' d='M7 9h1'/%3E%3Cpath stroke='%23477af5' d='M8 9h1'/%3E%3Cpath stroke='%234178f5' d='M9 9h1'/%3E%3Cpath stroke='%233a74f5' d='M10 9h1'/%3E%3Cpath stroke='%2396b6fa' d='M11 9h1'/%3E%3Cpath stroke='%23f2f6fe' d='M12 9h1'/%3E%3Cpath stroke='%2393b6fb' d='M14 9h1'/%3E%3Cpath stroke='%232069f6' d='M15 9h1'/%3E%3Cpath stroke='%232268f5' d='M16 9h1'/%3E%3Cpath stroke='%232569f2' d='M17 9h1'/%3E%3Cpath stroke='%232562e6' d='M18 9h1'/%3E%3Cpath stroke='%23194bbe' d='M19 9h1'/%3E%3Cpath stroke='%23376ef4' d='M1 10h1'/%3E%3Cpath stroke='%235181f6' d='M2 10h1'/%3E%3Cpath stroke='%235785f7' d='M3 10h1m1 0h1'/%3E%3Cpath stroke='%235281f6' d='M6 10h1'/%3E%3Cpath stroke='%23477bf6' d='M8 10h1'/%3E%3Cpath stroke='%234e82f7' d='M9 10h1'/%3E%3Cpath stroke='%23cadafc' d='M10 10h1'/%3E%3Cpath stroke='%23a0c0fb' d='M13 10h1'/%3E%3Cpath stroke='%232a72f6' d='M14 10h1'/%3E%3Cpath stroke='%231e6bf6' d='M15 10h1'/%3E%3Cpath stroke='%231f6af6' d='M16 10h1'/%3E%3Cpath stroke='%23216af3' d='M17 10h1'/%3E%3Cpath stroke='%232162e6' d='M18 10h1'/%3E%3Cpath stroke='%231649be' d='M19 10h1'/%3E%3Cpath stroke='%23326bf4' d='M1 11h1'/%3E%3Cpath stroke='%234b7df5' d='M2 11h1'/%3E%3Cpath stroke='%235483f6' d='M3 11h1'/%3E%3Cpath stroke='%235684f7' d='M4 11h1'/%3E%3Cpath stroke='%235583f7' d='M5 11h1'/%3E%3Cpath stroke='%234d80f6' d='M7 11h1'/%3E%3Cpath stroke='%23487df6' d='M8 11h1'/%3E%3Cpath stroke='%23bcd1fc' d='M9 11h1'/%3E%3Cpath stroke='%23dde8fd' d='M11 11h1'/%3E%3Cpath stroke='%235f97f8' d='M12 11h1'/%3E%3Cpath stroke='%232673f7' d='M13 11h1'/%3E%3Cpath stroke='%232171f7' d='M14 11h1'/%3E%3Cpath stroke='%231c6ff6' d='M15 11h1'/%3E%3Cpath stroke='%231c6df6' d='M16 11h1'/%3E%3Cpath stroke='%231c6af4' d='M17 11h1'/%3E%3Cpath stroke='%231c61e6' d='M18 11h1'/%3E%3Cpath stroke='%231248bf' d='M19 11h1'/%3E%3Cpath stroke='%232b66f4' d='M1 12h1'/%3E%3Cpath stroke='%234e7ff6' d='M3 12h1'/%3E%3Cpath stroke='%235383f6' d='M5 12h1'/%3E%3Cpath stroke='%235182f6' d='M6 12h1'/%3E%3Cpath stroke='%234d81f7' d='M7 12h1'/%3E%3Cpath stroke='%23487ff6' d='M8 12h1'/%3E%3Cpath stroke='%23dfe9fd' d='M9 12h1'/%3E%3Cpath stroke='%234687f7' d='M11 12h1'/%3E%3Cpath stroke='%232d7af7' d='M12 12h1'/%3E%3Cpath stroke='%232677f7' d='M13 12h1'/%3E%3Cpath stroke='%232174f7' d='M14 12h1'/%3E%3Cpath stroke='%231b71f7' d='M15 12h1'/%3E%3Cpath stroke='%23186ef7' d='M16 12h1'/%3E%3Cpath stroke='%23186af4' d='M17 12h1'/%3E%3Cpath stroke='%23165fe7' d='M18 12h1'/%3E%3Cpath stroke='%230f47c0' d='M19 12h1'/%3E%3Cpath stroke='%232562f3' d='M1 13h1'/%3E%3Cpath stroke='%233d73f4' d='M2 13h1'/%3E%3Cpath stroke='%23487bf5' d='M3 13h1'/%3E%3Cpath stroke='%234e80f6' d='M4 13h1'/%3E%3Cpath stroke='%235081f6' d='M5 13h1'/%3E%3Cpath stroke='%234e81f6' d='M6 13h1'/%3E%3Cpath stroke='%234b80f6' d='M7 13h1'/%3E%3Cpath stroke='%23477ff6' d='M8 13h1'/%3E%3Cpath stroke='%23d2e0fd' d='M9 13h1'/%3E%3Cpath stroke='%23edf3fe' d='M10 13h1'/%3E%3Cpath stroke='%23367ff7' d='M11 13h1'/%3E%3Cpath stroke='%232d7cf7' d='M12 13h1'/%3E%3Cpath stroke='%232679f8' d='M13 13h1'/%3E%3Cpath stroke='%232077f7' d='M14 13h1'/%3E%3Cpath stroke='%231973f7' d='M15 13h1'/%3E%3Cpath stroke='%23166ff7' d='M16 13h1'/%3E%3Cpath stroke='%231369f4' d='M17 13h1'/%3E%3Cpath stroke='%23105de8' d='M18 13h1'/%3E%3Cpath stroke='%230a44bf' d='M19 13h1'/%3E%3Cpath stroke='%231e5df3' d='M1 14h1'/%3E%3Cpath stroke='%23497bf5' d='M4 14h1'/%3E%3Cpath stroke='%234a7ef7' d='M6 14h1'/%3E%3Cpath stroke='%23487ef6' d='M7 14h1'/%3E%3Cpath stroke='%23457ff6' d='M8 14h1'/%3E%3Cpath stroke='%234180f6' d='M9 14h1'/%3E%3Cpath stroke='%233b7ff6' d='M10 14h1'/%3E%3Cpath stroke='%23357ff7' d='M11 14h1'/%3E%3Cpath stroke='%232d7df7' d='M12 14h1'/%3E%3Cpath stroke='%23257af8' d='M13 14h1'/%3E%3Cpath stroke='%231e77f8' d='M14 14h1'/%3E%3Cpath stroke='%231773f8' d='M15 14h1'/%3E%3Cpath stroke='%23116df7' d='M16 14h1'/%3E%3Cpath stroke='%230d66f4' d='M17 14h1m-3 3h1'/%3E%3Cpath stroke='%230b59e7' d='M18 14h1'/%3E%3Cpath stroke='%230641c0' d='M19 14h1m-6 5h1'/%3E%3Cpath stroke='%231859f3' d='M1 15h1'/%3E%3Cpath stroke='%232e68f4' d='M2 15h1'/%3E%3Cpath stroke='%233a71f4' d='M3 15h1'/%3E%3Cpath stroke='%234277f5' d='M4 15h1'/%3E%3Cpath stroke='%23467af5' d='M5 15h1'/%3E%3Cpath stroke='%23457af6' d='M6 15h1'/%3E%3Cpath stroke='%23437bf6' d='M7 15h1'/%3E%3Cpath stroke='%23417cf6' d='M8 15h1'/%3E%3Cpath stroke='%23cbdcfd' d='M9 15h1'/%3E%3Cpath stroke='%23327df7' d='M11 15h1'/%3E%3Cpath stroke='%232a7cf8' d='M12 15h1'/%3E%3Cpath stroke='%23247af8' d='M13 15h1'/%3E%3Cpath stroke='%231d77f8' d='M14 15h1'/%3E%3Cpath stroke='%231573f8' d='M15 15h1'/%3E%3Cpath stroke='%230e6cf8' d='M16 15h1'/%3E%3Cpath stroke='%230963f4' d='M17 15h1'/%3E%3Cpath stroke='%230556e7' d='M18 15h1'/%3E%3Cpath stroke='%23023fbf' d='M19 15h1'/%3E%3Cpath stroke='%231456f3' d='M1 16h1'/%3E%3Cpath stroke='%232562f4' d='M2 16h1'/%3E%3Cpath stroke='%233971f4' d='M4 16h1'/%3E%3Cpath stroke='%233d74f5' d='M5 16h1'/%3E%3Cpath stroke='%233d74f6' d='M6 16h1'/%3E%3Cpath stroke='%233b75f5' d='M7 16h1'/%3E%3Cpath stroke='%233976f5' d='M8 16h1'/%3E%3Cpath stroke='%23f5f8fe' d='M9 16h1'/%3E%3Cpath stroke='%232c78f7' d='M11 16h1'/%3E%3Cpath stroke='%232577f7' d='M12 16h1'/%3E%3Cpath stroke='%231f76f7' d='M13 16h1'/%3E%3Cpath stroke='%231972f7' d='M14 16h1'/%3E%3Cpath stroke='%23116ef8' d='M15 16h1'/%3E%3Cpath stroke='%230b68f7' d='M16 16h1'/%3E%3Cpath stroke='%230560f4' d='M17 16h1'/%3E%3Cpath stroke='%230253e6' d='M18 16h1'/%3E%3Cpath stroke='%23013dbe' d='M19 16h1'/%3E%3Cpath stroke='%230e50ed' d='M1 17h1'/%3E%3Cpath stroke='%231c5bef' d='M2 17h1'/%3E%3Cpath stroke='%232863f0' d='M3 17h1'/%3E%3Cpath stroke='%232f68f0' d='M4 17h1'/%3E%3Cpath stroke='%23336bf1' d='M5 17h1'/%3E%3Cpath stroke='%23346cf1' d='M6 17h1'/%3E%3Cpath stroke='%23316cf2' d='M7 17h1'/%3E%3Cpath stroke='%23316df2' d='M8 17h1'/%3E%3Cpath stroke='%232e6ff2' d='M9 17h1'/%3E%3Cpath stroke='%232a70f2' d='M10 17h1'/%3E%3Cpath stroke='%232570f3' d='M11 17h1'/%3E%3Cpath stroke='%231f6ff3' d='M12 17h1'/%3E%3Cpath stroke='%23196df4' d='M13 17h1'/%3E%3Cpath stroke='%23136af4' d='M14 17h1'/%3E%3Cpath stroke='%230760f3' d='M16 17h1'/%3E%3Cpath stroke='%23025af0' d='M17 17h1'/%3E%3Cpath stroke='%23004de2' d='M18 17h1'/%3E%3Cpath stroke='%23003ab9' d='M19 17h1'/%3E%3Cpath stroke='%23285edf' d='M1 18h1'/%3E%3Cpath stroke='%23134fdf' d='M2 18h1'/%3E%3Cpath stroke='%231b55df' d='M3 18h1'/%3E%3Cpath stroke='%23215ae2' d='M4 18h1'/%3E%3Cpath stroke='%23255ce1' d='M5 18h1'/%3E%3Cpath stroke='%23265de0' d='M6 18h1'/%3E%3Cpath stroke='%23245ce1' d='M7 18h1'/%3E%3Cpath stroke='%23235ee2' d='M8 18h1'/%3E%3Cpath stroke='%23215ee2' d='M9 18h1'/%3E%3Cpath stroke='%231e5ee2' d='M10 18h1'/%3E%3Cpath stroke='%231b5fe5' d='M11 18h1'/%3E%3Cpath stroke='%23165ee5' d='M12 18h1'/%3E%3Cpath stroke='%23135de6' d='M13 18h1'/%3E%3Cpath stroke='%230e5be5' d='M14 18h1'/%3E%3Cpath stroke='%230958e6' d='M15 18h1'/%3E%3Cpath stroke='%230454e6' d='M16 18h1'/%3E%3Cpath stroke='%23014ee2' d='M17 18h1'/%3E%3Cpath stroke='%230045d3' d='M18 18h1'/%3E%3Cpath stroke='%231f4eb8' d='M19 18h1'/%3E%3Cpath stroke='%23d0daf1' d='M1 19h1'/%3E%3Cpath stroke='%232856c3' d='M2 19h1'/%3E%3Cpath stroke='%230d3fb6' d='M3 19h1'/%3E%3Cpath stroke='%231144bd' d='M4 19h1'/%3E%3Cpath stroke='%231245bb' d='M5 19h1'/%3E%3Cpath stroke='%231445b9' d='M6 19h1'/%3E%3Cpath stroke='%231244b9' d='M7 19h1'/%3E%3Cpath stroke='%231345bc' d='M8 19h1'/%3E%3Cpath stroke='%231346bd' d='M9 19h1'/%3E%3Cpath stroke='%231045be' d='M10 19h1'/%3E%3Cpath stroke='%230d45c0' d='M11 19h1'/%3E%3Cpath stroke='%230a45c1' d='M12 19h1'/%3E%3Cpath stroke='%230844c3' d='M13 19h1'/%3E%3Cpath stroke='%23033fc0' d='M15 19h1'/%3E%3Cpath stroke='%23013fc3' d='M16 19h1'/%3E%3Cpath stroke='%23003bbe' d='M17 19h1'/%3E%3Cpath stroke='%231f4eb9' d='M18 19h1'/%3E%3Cpath stroke='%23cfd8ed' d='M19 19h1'/%3E%3C/svg%3E")
+    background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 -0.5 21 21' shape-rendering='crispEdges'%3E%3Cpath stroke='%23b5c6ef' d='M1 0h1m17 0h1M0 1h1m19 0h1M0 19h1m19 0h1M1 20h1m17 0h1'/%3E%3Cpath stroke='%23f4f6fd' d='M2 0h1m17 2h1M0 18h1m17 2h1'/%3E%3Cpath stroke='%23fff' d='M3 0h16M0 2h1M0 3h1m19 0h1M0 4h1m8 0h3m8 0h1M0 5h1m7 0h1m3 0h1m7 0h1M0 6h1m6 0h1m5 0h1m6 0h1M0 7h1m12 0h1m6 0h1M0 8h1m12 0h1m6 0h1M0 9h1m12 0h1m6 0h1M0 10h1m10 0h2m7 0h1M0 11h1m9 0h1m9 0h1M0 12h1m9 0h1m9 0h1M0 13h1m19 0h1M0 14h1m19 0h1M0 15h1m9 0h1m9 0h1M0 16h1m9 0h1m9 0h1M0 17h1m19 0h1m-1 1h1M2 20h16'/%3E%3Cpath stroke='%23dce5fd' d='M1 1h1'/%3E%3Cpath stroke='%23739af8' d='M2 1h1'/%3E%3Cpath stroke='%23608cf7' d='M3 1h1M2 8h1'/%3E%3Cpath stroke='%235584f6' d='M4 1h1'/%3E%3Cpath stroke='%234d7ef6' d='M5 1h1M1 6h1m5 4h1'/%3E%3Cpath stroke='%23487af5' d='M6 1h1'/%3E%3Cpath stroke='%234276f5' d='M7 1h1M3 14h1'/%3E%3Cpath stroke='%234478f5' d='M8 1h1m5 3h1M2 12h1'/%3E%3Cpath stroke='%233e73f5' d='M9 1h2'/%3E%3Cpath stroke='%233b71f5' d='M11 1h2'/%3E%3Cpath stroke='%23336cf4' d='M13 1h2'/%3E%3Cpath stroke='%23306af4' d='M15 1h1'/%3E%3Cpath stroke='%232864f4' d='M16 1h1'/%3E%3Cpath stroke='%231f5def' d='M17 1h1'/%3E%3Cpath stroke='%233467e0' d='M18 1h1'/%3E%3Cpath stroke='%23d2dbf2' d='M19 1h1'/%3E%3Cpath stroke='%23769cf8' d='M1 2h1'/%3E%3Cpath stroke='%2390aff9' d='M2 2h1'/%3E%3Cpath stroke='%2394b2f9' d='M3 2h1'/%3E%3Cpath stroke='%2385a7f8' d='M4 2h1'/%3E%3Cpath stroke='%23759cf8' d='M5 2h1'/%3E%3Cpath stroke='%236e97f8' d='M6 2h1M2 6h1'/%3E%3Cpath stroke='%236892f7' d='M7 2h1'/%3E%3Cpath stroke='%236690f7' d='M8 2h1'/%3E%3Cpath stroke='%23628ef7' d='M9 2h1m0 1h1'/%3E%3Cpath stroke='%235f8cf7' d='M10 2h1'/%3E%3Cpath stroke='%235e8bf7' d='M11 2h1'/%3E%3Cpath stroke='%235988f6' d='M12 2h1'/%3E%3Cpath stroke='%235685f6' d='M13 2h1'/%3E%3Cpath stroke='%235082f6' d='M14 2h1'/%3E%3Cpath stroke='%23497cf5' d='M15 2h1'/%3E%3Cpath stroke='%233f75f5' d='M16 2h1m-2 2h1'/%3E%3Cpath stroke='%23326bf2' d='M17 2h1'/%3E%3Cpath stroke='%23235ce3' d='M18 2h1'/%3E%3Cpath stroke='%23305cc5' d='M19 2h1'/%3E%3Cpath stroke='%236590f7' d='M1 3h1'/%3E%3Cpath stroke='%2397b4f9' d='M2 3h1'/%3E%3Cpath stroke='%239ab7fa' d='M3 3h1'/%3E%3Cpath stroke='%2389aaf9' d='M4 3h1M2 4h1'/%3E%3Cpath stroke='%237aa0f8' d='M5 3h1'/%3E%3Cpath stroke='%23729af8' d='M6 3h1'/%3E%3Cpath stroke='%236d95f8' d='M7 3h1'/%3E%3Cpath stroke='%236892f8' d='M8 3h1M2 7h1'/%3E%3Cpath stroke='%23658ff7' d='M9 3h1'/%3E%3Cpath stroke='%23618df7' d='M11 3h1'/%3E%3Cpath stroke='%235d8af7' d='M12 3h1M3 9h1'/%3E%3Cpath stroke='%235987f6' d='M13 3h1M2 9h1'/%3E%3Cpath stroke='%235283f6' d='M14 3h1'/%3E%3Cpath stroke='%234c7ef6' d='M15 3h1M5 14h1'/%3E%3Cpath stroke='%234377f5' d='M16 3h1'/%3E%3Cpath stroke='%23376ef2' d='M17 3h1'/%3E%3Cpath stroke='%23285fe3' d='M18 3h1'/%3E%3Cpath stroke='%231546b9' d='M19 3h1'/%3E%3Cpath stroke='%235886f6' d='M1 4h1'/%3E%3Cpath stroke='%238dadf9' d='M3 4h1'/%3E%3Cpath stroke='%237fa3f8' d='M4 4h1'/%3E%3Cpath stroke='%237199f8' d='M5 4h1M4 5h1'/%3E%3Cpath stroke='%236a93f8' d='M6 4h1M4 6h1M3 7h1'/%3E%3Cpath stroke='%2392aff9' d='M7 4h1'/%3E%3Cpath stroke='%23e1e9fd' d='M8 4h1'/%3E%3Cpath stroke='%23e0e8fd' d='M12 4h1'/%3E%3Cpath stroke='%2381a4f8' d='M13 4h1'/%3E%3Cpath stroke='%233a72f4' d='M16 4h1'/%3E%3Cpath stroke='%23346cf2' d='M17 4h1'/%3E%3Cpath stroke='%232a61e3' d='M18 4h1'/%3E%3Cpath stroke='%231848bb' d='M19 4h1'/%3E%3Cpath stroke='%235282f6' d='M1 5h1m4 6h1m-3 1h1'/%3E%3Cpath stroke='%23799ff8' d='M2 5h1'/%3E%3Cpath stroke='%237ca1f8' d='M3 5h1'/%3E%3Cpath stroke='%236791f8' d='M5 5h1'/%3E%3Cpath stroke='%238eacf9' d='M6 5h1'/%3E%3Cpath stroke='%23f3f6fe' d='M7 5h1'/%3E%3Cpath stroke='%23d8e2fd' d='M9 5h1'/%3E%3Cpath stroke='%23cfdcfc' d='M10 5h1'/%3E%3Cpath stroke='%23ecf1fe' d='M11 5h1'/%3E%3Cpath stroke='%23eff4fe' d='M13 5h1'/%3E%3Cpath stroke='%23749af7' d='M14 5h1'/%3E%3Cpath stroke='%23326cf4' d='M15 5h1'/%3E%3Cpath stroke='%23316bf4' d='M16 5h1M3 16h1'/%3E%3Cpath stroke='%233069f1' d='M17 5h1'/%3E%3Cpath stroke='%232c62e4' d='M18 5h1'/%3E%3Cpath stroke='%231d4cbc' d='M19 5h1m-1 1h1'/%3E%3Cpath stroke='%237099f8' d='M3 6h1'/%3E%3Cpath stroke='%23628cf8' d='M5 6h1'/%3E%3Cpath stroke='%23d3dffd' d='M6 6h1'/%3E%3Cpath stroke='%23b2c6fb' d='M8 6h1'/%3E%3Cpath stroke='%234777f6' d='M9 6h1'/%3E%3Cpath stroke='%234072f5' d='M10 6h1'/%3E%3Cpath stroke='%234a7bf6' d='M11 6h1'/%3E%3Cpath stroke='%23c8d7fc' d='M12 6h1'/%3E%3Cpath stroke='%23c6d6fc' d='M14 6h1'/%3E%3Cpath stroke='%232c69f5' d='M15 6h1'/%3E%3Cpath stroke='%232d69f5' d='M16 6h1'/%3E%3Cpath stroke='%232e69f2' d='M17 6h1'/%3E%3Cpath stroke='%232c63e5' d='M18 6h1'/%3E%3Cpath stroke='%234679f5' d='M1 7h1M1 8h1'/%3E%3Cpath stroke='%23658ff8' d='M4 7h1'/%3E%3Cpath stroke='%235e89f7' d='M5 7h1'/%3E%3Cpath stroke='%23e6edfe' d='M6 7h1'/%3E%3Cpath stroke='%23e5ecfe' d='M7 7h1'/%3E%3Cpath stroke='%235a85f7' d='M8 7h1'/%3E%3Cpath stroke='%234375f5' d='M9 7h1'/%3E%3Cpath stroke='%233d71f5' d='M10 7h1'/%3E%3Cpath stroke='%23366ef4' d='M11 7h1M2 14h1'/%3E%3Cpath stroke='%236c97f8' d='M12 7h1'/%3E%3Cpath stroke='%23cfddfd' d='M14 7h1'/%3E%3Cpath stroke='%232766f5' d='M15 7h1'/%3E%3Cpath stroke='%232a68f5' d='M16 7h1'/%3E%3Cpath stroke='%232c69f2' d='M17 7h1'/%3E%3Cpath stroke='%232a62e4' d='M18 7h1'/%3E%3Cpath stroke='%231c4cbd' d='M19 7h1'/%3E%3Cpath stroke='%23628df8' d='M3 8h1'/%3E%3Cpath stroke='%23608bf7' d='M4 8h1'/%3E%3Cpath stroke='%235b87f7' d='M5 8h1'/%3E%3Cpath stroke='%235482f7' d='M6 8h1'/%3E%3Cpath stroke='%234e7cf6' d='M7 8h1'/%3E%3Cpath stroke='%234778f6' d='M8 8h1'/%3E%3Cpath stroke='%234174f5' d='M9 8h1'/%3E%3Cpath stroke='%233a71f5' d='M10 8h1'/%3E%3Cpath stroke='%23346ef4' d='M11 8h1'/%3E%3Cpath stroke='%2385a9f9' d='M12 8h1'/%3E%3Cpath stroke='%23cbdbfd' d='M14 8h1'/%3E%3Cpath stroke='%232266f5' d='M15 8h1'/%3E%3Cpath stroke='%232567f5' d='M16 8h1'/%3E%3Cpath stroke='%232968f2' d='M17 8h1'/%3E%3Cpath stroke='%232963e4' d='M18 8h1'/%3E%3Cpath stroke='%231b4bbd' d='M19 8h1'/%3E%3Cpath stroke='%233c72f4' d='M1 9h1'/%3E%3Cpath stroke='%235d89f7' d='M4 9h1'/%3E%3Cpath stroke='%235986f7' d='M5 9h1m-2 1h1'/%3E%3Cpath stroke='%235381f6' d='M6 9h1'/%3E%3Cpath stroke='%234e7ef6' d='M7 9h1'/%3E%3Cpath stroke='%23477af5' d='M8 9h1'/%3E%3Cpath stroke='%234178f5' d='M9 9h1'/%3E%3Cpath stroke='%233a74f5' d='M10 9h1'/%3E%3Cpath stroke='%2396b6fa' d='M11 9h1'/%3E%3Cpath stroke='%23f2f6fe' d='M12 9h1'/%3E%3Cpath stroke='%2393b6fb' d='M14 9h1'/%3E%3Cpath stroke='%232069f6' d='M15 9h1'/%3E%3Cpath stroke='%232268f5' d='M16 9h1'/%3E%3Cpath stroke='%232569f2' d='M17 9h1'/%3E%3Cpath stroke='%232562e6' d='M18 9h1'/%3E%3Cpath stroke='%23194bbe' d='M19 9h1'/%3E%3Cpath stroke='%23376ef4' d='M1 10h1'/%3E%3Cpath stroke='%235181f6' d='M2 10h1'/%3E%3Cpath stroke='%235785f7' d='M3 10h1m1 0h1'/%3E%3Cpath stroke='%235281f6' d='M6 10h1'/%3E%3Cpath stroke='%23477bf6' d='M8 10h1'/%3E%3Cpath stroke='%234e82f7' d='M9 10h1'/%3E%3Cpath stroke='%23cadafc' d='M10 10h1'/%3E%3Cpath stroke='%23a0c0fb' d='M13 10h1'/%3E%3Cpath stroke='%232a72f6' d='M14 10h1'/%3E%3Cpath stroke='%231e6bf6' d='M15 10h1'/%3E%3Cpath stroke='%231f6af6' d='M16 10h1'/%3E%3Cpath stroke='%23216af3' d='M17 10h1'/%3E%3Cpath stroke='%232162e6' d='M18 10h1'/%3E%3Cpath stroke='%231649be' d='M19 10h1'/%3E%3Cpath stroke='%23326bf4' d='M1 11h1'/%3E%3Cpath stroke='%234b7df5' d='M2 11h1'/%3E%3Cpath stroke='%235483f6' d='M3 11h1'/%3E%3Cpath stroke='%235684f7' d='M4 11h1'/%3E%3Cpath stroke='%235583f7' d='M5 11h1'/%3E%3Cpath stroke='%234d80f6' d='M7 11h1'/%3E%3Cpath stroke='%23487df6' d='M8 11h1'/%3E%3Cpath stroke='%23bcd1fc' d='M9 11h1'/%3E%3Cpath stroke='%23dde8fd' d='M11 11h1'/%3E%3Cpath stroke='%235f97f8' d='M12 11h1'/%3E%3Cpath stroke='%232673f7' d='M13 11h1'/%3E%3Cpath stroke='%232171f7' d='M14 11h1'/%3E%3Cpath stroke='%231c6ff6' d='M15 11h1'/%3E%3Cpath stroke='%231c6df6' d='M16 11h1'/%3E%3Cpath stroke='%231c6af4' d='M17 11h1'/%3E%3Cpath stroke='%231c61e6' d='M18 11h1'/%3E%3Cpath stroke='%231248bf' d='M19 11h1'/%3E%3Cpath stroke='%232b66f4' d='M1 12h1'/%3E%3Cpath stroke='%234e7ff6' d='M3 12h1'/%3E%3Cpath stroke='%235383f6' d='M5 12h1'/%3E%3Cpath stroke='%235182f6' d='M6 12h1'/%3E%3Cpath stroke='%234d81f7' d='M7 12h1'/%3E%3Cpath stroke='%23487ff6' d='M8 12h1'/%3E%3Cpath stroke='%23dfe9fd' d='M9 12h1'/%3E%3Cpath stroke='%234687f7' d='M11 12h1'/%3E%3Cpath stroke='%232d7af7' d='M12 12h1'/%3E%3Cpath stroke='%232677f7' d='M13 12h1'/%3E%3Cpath stroke='%232174f7' d='M14 12h1'/%3E%3Cpath stroke='%231b71f7' d='M15 12h1'/%3E%3Cpath stroke='%23186ef7' d='M16 12h1'/%3E%3Cpath stroke='%23186af4' d='M17 12h1'/%3E%3Cpath stroke='%23165fe7' d='M18 12h1'/%3E%3Cpath stroke='%230f47c0' d='M19 12h1'/%3E%3Cpath stroke='%232562f3' d='M1 13h1'/%3E%3Cpath stroke='%233d73f4' d='M2 13h1'/%3E%3Cpath stroke='%23487bf5' d='M3 13h1'/%3E%3Cpath stroke='%234e80f6' d='M4 13h1'/%3E%3Cpath stroke='%235081f6' d='M5 13h1'/%3E%3Cpath stroke='%234e81f6' d='M6 13h1'/%3E%3Cpath stroke='%234b80f6' d='M7 13h1'/%3E%3Cpath stroke='%23477ff6' d='M8 13h1'/%3E%3Cpath stroke='%23d2e0fd' d='M9 13h1'/%3E%3Cpath stroke='%23edf3fe' d='M10 13h1'/%3E%3Cpath stroke='%23367ff7' d='M11 13h1'/%3E%3Cpath stroke='%232d7cf7' d='M12 13h1'/%3E%3Cpath stroke='%232679f8' d='M13 13h1'/%3E%3Cpath stroke='%232077f7' d='M14 13h1'/%3E%3Cpath stroke='%231973f7' d='M15 13h1'/%3E%3Cpath stroke='%23166ff7' d='M16 13h1'/%3E%3Cpath stroke='%231369f4' d='M17 13h1'/%3E%3Cpath stroke='%23105de8' d='M18 13h1'/%3E%3Cpath stroke='%230a44bf' d='M19 13h1'/%3E%3Cpath stroke='%231e5df3' d='M1 14h1'/%3E%3Cpath stroke='%23497bf5' d='M4 14h1'/%3E%3Cpath stroke='%234a7ef7' d='M6 14h1'/%3E%3Cpath stroke='%23487ef6' d='M7 14h1'/%3E%3Cpath stroke='%23457ff6' d='M8 14h1'/%3E%3Cpath stroke='%234180f6' d='M9 14h1'/%3E%3Cpath stroke='%233b7ff6' d='M10 14h1'/%3E%3Cpath stroke='%23357ff7' d='M11 14h1'/%3E%3Cpath stroke='%232d7df7' d='M12 14h1'/%3E%3Cpath stroke='%23257af8' d='M13 14h1'/%3E%3Cpath stroke='%231e77f8' d='M14 14h1'/%3E%3Cpath stroke='%231773f8' d='M15 14h1'/%3E%3Cpath stroke='%23116df7' d='M16 14h1'/%3E%3Cpath stroke='%230d66f4' d='M17 14h1m-3 3h1'/%3E%3Cpath stroke='%230b59e7' d='M18 14h1'/%3E%3Cpath stroke='%230641c0' d='M19 14h1m-6 5h1'/%3E%3Cpath stroke='%231859f3' d='M1 15h1'/%3E%3Cpath stroke='%232e68f4' d='M2 15h1'/%3E%3Cpath stroke='%233a71f4' d='M3 15h1'/%3E%3Cpath stroke='%234277f5' d='M4 15h1'/%3E%3Cpath stroke='%23467af5' d='M5 15h1'/%3E%3Cpath stroke='%23457af6' d='M6 15h1'/%3E%3Cpath stroke='%23437bf6' d='M7 15h1'/%3E%3Cpath stroke='%23417cf6' d='M8 15h1'/%3E%3Cpath stroke='%23cbdcfd' d='M9 15h1'/%3E%3Cpath stroke='%23327df7' d='M11 15h1'/%3E%3Cpath stroke='%232a7cf8' d='M12 15h1'/%3E%3Cpath stroke='%23247af8' d='M13 15h1'/%3E%3Cpath stroke='%231d77f8' d='M14 15h1'/%3E%3Cpath stroke='%231573f8' d='M15 15h1'/%3E%3Cpath stroke='%230e6cf8' d='M16 15h1'/%3E%3Cpath stroke='%230963f4' d='M17 15h1'/%3E%3Cpath stroke='%230556e7' d='M18 15h1'/%3E%3Cpath stroke='%23023fbf' d='M19 15h1'/%3E%3Cpath stroke='%231456f3' d='M1 16h1'/%3E%3Cpath stroke='%232562f4' d='M2 16h1'/%3E%3Cpath stroke='%233971f4' d='M4 16h1'/%3E%3Cpath stroke='%233d74f5' d='M5 16h1'/%3E%3Cpath stroke='%233d74f6' d='M6 16h1'/%3E%3Cpath stroke='%233b75f5' d='M7 16h1'/%3E%3Cpath stroke='%233976f5' d='M8 16h1'/%3E%3Cpath stroke='%23f5f8fe' d='M9 16h1'/%3E%3Cpath stroke='%232c78f7' d='M11 16h1'/%3E%3Cpath stroke='%232577f7' d='M12 16h1'/%3E%3Cpath stroke='%231f76f7' d='M13 16h1'/%3E%3Cpath stroke='%231972f7' d='M14 16h1'/%3E%3Cpath stroke='%23116ef8' d='M15 16h1'/%3E%3Cpath stroke='%230b68f7' d='M16 16h1'/%3E%3Cpath stroke='%230560f4' d='M17 16h1'/%3E%3Cpath stroke='%230253e6' d='M18 16h1'/%3E%3Cpath stroke='%23013dbe' d='M19 16h1'/%3E%3Cpath stroke='%230e50ed' d='M1 17h1'/%3E%3Cpath stroke='%231c5bef' d='M2 17h1'/%3E%3Cpath stroke='%232863f0' d='M3 17h1'/%3E%3Cpath stroke='%232f68f0' d='M4 17h1'/%3E%3Cpath stroke='%23336bf1' d='M5 17h1'/%3E%3Cpath stroke='%23346cf1' d='M6 17h1'/%3E%3Cpath stroke='%23316cf2' d='M7 17h1'/%3E%3Cpath stroke='%23316df2' d='M8 17h1'/%3E%3Cpath stroke='%232e6ff2' d='M9 17h1'/%3E%3Cpath stroke='%232a70f2' d='M10 17h1'/%3E%3Cpath stroke='%232570f3' d='M11 17h1'/%3E%3Cpath stroke='%231f6ff3' d='M12 17h1'/%3E%3Cpath stroke='%23196df4' d='M13 17h1'/%3E%3Cpath stroke='%23136af4' d='M14 17h1'/%3E%3Cpath stroke='%230760f3' d='M16 17h1'/%3E%3Cpath stroke='%23025af0' d='M17 17h1'/%3E%3Cpath stroke='%23004de2' d='M18 17h1'/%3E%3Cpath stroke='%23003ab9' d='M19 17h1'/%3E%3Cpath stroke='%23285edf' d='M1 18h1'/%3E%3Cpath stroke='%23134fdf' d='M2 18h1'/%3E%3Cpath stroke='%231b55df' d='M3 18h1'/%3E%3Cpath stroke='%23215ae2' d='M4 18h1'/%3E%3Cpath stroke='%23255ce1' d='M5 18h1'/%3E%3Cpath stroke='%23265de0' d='M6 18h1'/%3E%3Cpath stroke='%23245ce1' d='M7 18h1'/%3E%3Cpath stroke='%23235ee2' d='M8 18h1'/%3E%3Cpath stroke='%23215ee2' d='M9 18h1'/%3E%3Cpath stroke='%231e5ee2' d='M10 18h1'/%3E%3Cpath stroke='%231b5fe5' d='M11 18h1'/%3E%3Cpath stroke='%23165ee5' d='M12 18h1'/%3E%3Cpath stroke='%23135de6' d='M13 18h1'/%3E%3Cpath stroke='%230e5be5' d='M14 18h1'/%3E%3Cpath stroke='%230958e6' d='M15 18h1'/%3E%3Cpath stroke='%230454e6' d='M16 18h1'/%3E%3Cpath stroke='%23014ee2' d='M17 18h1'/%3E%3Cpath stroke='%230045d3' d='M18 18h1'/%3E%3Cpath stroke='%231f4eb8' d='M19 18h1'/%3E%3Cpath stroke='%23d0daf1' d='M1 19h1'/%3E%3Cpath stroke='%232856c3' d='M2 19h1'/%3E%3Cpath stroke='%230d3fb6' d='M3 19h1'/%3E%3Cpath stroke='%231144bd' d='M4 19h1'/%3E%3Cpath stroke='%231245bb' d='M5 19h1'/%3E%3Cpath stroke='%231445b9' d='M6 19h1'/%3E%3Cpath stroke='%231244b9' d='M7 19h1'/%3E%3Cpath stroke='%231345bc' d='M8 19h1'/%3E%3Cpath stroke='%231346bd' d='M9 19h1'/%3E%3Cpath stroke='%231045be' d='M10 19h1'/%3E%3Cpath stroke='%230d45c0' d='M11 19h1'/%3E%3Cpath stroke='%230a45c1' d='M12 19h1'/%3E%3Cpath stroke='%230844c3' d='M13 19h1'/%3E%3Cpath stroke='%23033fc0' d='M15 19h1'/%3E%3Cpath stroke='%23013fc3' d='M16 19h1'/%3E%3Cpath stroke='%23003bbe' d='M17 19h1'/%3E%3Cpath stroke='%231f4eb9' d='M18 19h1'/%3E%3Cpath stroke='%23cfd8ed' d='M19 19h1'/%3E%3C/svg%3E");
+    cursor: url("../cur/h.cur"), help;
 }
 
 .winbtn[aria-label=Help]:hover {
@@ -2372,7 +2376,7 @@ button {
 .dispc {
     position: relative;
     padding: 5px 5px 0;
-    color: #000;
+    color: black;
     font: 11px Tahoma, 'Noto Sans', sans-serif;
     background: #ece9d8;
 }
@@ -2393,7 +2397,7 @@ button {
     position: relative;
     height: 19px;
     padding: 0 6px 1px;
-    color: #000;
+    color: black;
     font: inherit;
     background: linear-gradient(180deg,
             rgba(255, 255, 255, 1) 0%,
@@ -2482,7 +2486,7 @@ button {
     width: 270px;
     height: 112px;
     overflow-y: scroll;
-    background: #fff;
+    background: white;
     border: 1px solid #7f9db9;
     scrollbar-width: 0;
 }
@@ -2497,7 +2501,7 @@ button {
     gap: 2px;
     height: 17px;
     padding-left: 5px;
-    cursor: default;
+    cursor: url("../cur/d.cur"), default;
 }
 
 .bgitem img {
@@ -2512,13 +2516,13 @@ button {
 
 .bgitem.sel span {
     background: #316ac5;
-    color: #fff;
-    border:1px dotted gray;
+    color: white;
+    border: 1px dotted gray;
 }
 
 .appwin.inactive .bgitem.sel span {
     background: #d4d0c8;
-    color: #000;
+    color: black;
 }
 
 
@@ -2551,7 +2555,8 @@ button {
     margin-top: 9px;
 }
 
-.dispc select,.arp select {
+.dispc select,
+.arp select {
     appearance: none;
     -webkit-appearance: none;
     width: 73px;
@@ -2560,16 +2565,19 @@ button {
     font: inherit;
     border: 1px solid #7f9db9;
     border-radius: 0;
-    background: #fff url("../images/dropdown.svg") right / 17px 16px no-repeat;
+    background: white url("../images/dropdown.svg") right / 17px 16px no-repeat;
+    cursor: url("../cur/d.cur"), default;
 }
 
-.dispc select:active,.arp select:active {
+.dispc select:active,
+.arp select:active {
     border: 1px solid #7f9db9;
     border-radius: 0;
     background: url(../images/dropdown-active.svg) right / 17px 16px no-repeat;
 }
 
-.dispc select:hover,.arp select:hover {
+.dispc select:hover,
+.arp select:hover {
     background: url(../images/dropdown-hover.svg) right / 17px 16px no-repeat;
 }
 
@@ -2578,14 +2586,14 @@ button {
     width: 73px;
     height: 20px;
     padding: 2px;
-    background: #fff;
+    background: white;
     border: 1px solid #7f9db9;
 }
 
 .colorbtn i {
     flex: 1;
     background: var(--c, #004e98);
-    border: 1px solid #000;
+    border: 1px solid black;
 }
 
 .colorbtn b {
@@ -2600,19 +2608,19 @@ button {
     top: 6px;
     border-left: 3px solid transparent;
     border-right: 3px solid transparent;
-    border-top: 3px solid #000;
+    border-top: 3px solid black;
 }
 
 .exp .grp>h3.cp {
     padding-left: 32px;
     overflow: visible;
     background: linear-gradient(90deg, #0c4fd8 0%, #2f6fe6 70%, #3f82ee 100%);
-    color: #fff;
+    color: white;
 }
 
 .exp .grp>h3.cp:hover {
     color: #428eff;
-    cursor: pointer;
+    cursor: url("../cur/p.cur"), pointer;
 }
 
 .exp .grp>h3.cp::after {
@@ -2637,10 +2645,10 @@ button {
     z-index: 6000;
     min-width: 126px;
     padding: 2px;
-    background: #fff;
+    background: white;
     border: 1px solid #aca899;
     box-shadow: 2px 2px 3px rgba(0, 0, 0, .35);
-    color: #000;
+    color: black;
     font: 11px Tahoma, 'Noto Sans', sans-serif;
     user-select: none;
     animation: cm-in 120ms steps(3) both;
@@ -2667,12 +2675,12 @@ button {
     height: 17px;
     padding: 0 22px 0 17px;
     white-space: nowrap;
-    cursor: default;
+    cursor: url("../cur/d.cur"), default;
 }
 
 .cm-item:hover:not(.dis) {
     background: #316ac5;
-    color: #fff;
+    color: white;
 }
 
 .cm-item.dis {
@@ -2712,11 +2720,13 @@ button {
     content: "•";
     position: absolute;
     left: 5px;
-    top: 4px;
+    top: 0px;
     width: 7px;
-    height: 4px;
-    border-left: 2px solid currentColor;
-    border-bottom: 2px solid currentColor;
+    height: 16px;
+    font-size: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .cm-sub {
@@ -2726,10 +2736,10 @@ button {
     top: -3px;
     min-width: 140px;
     padding: 2px;
-    background: #fff;
+    background: white;
     border: 1px solid #aca899;
     box-shadow: 2px 2px 3px rgba(0, 0, 0, .35);
-    color: #000;
+    color: black;
 }
 
 .cm-item:hover>.cm-sub {
@@ -2776,6 +2786,7 @@ button {
 
 .pane {
     inset: 0;
+    overflow-x: hidden;
 }
 
 .pane>* {
@@ -2809,7 +2820,8 @@ button {
 }
 
 .sp-text .g18 {
-    margin-top: 18px;
+    margin-top: 12px;
+    white-space: pre-wrap;
 }
 
 #syspWindow {
@@ -2823,7 +2835,7 @@ button {
 #syspWindow .dlgbody {
     position: relative;
     padding: 5px 5px 0;
-    color: #000;
+    color: black;
     font: 11px Tahoma, 'Noto Sans', sans-serif;
     background: #ece9d8;
     --tab-bg: linear-gradient(180deg, rgba(252, 252, 254, 1) 0%, rgba(244, 243, 238, 1) 100%);
@@ -2854,7 +2866,7 @@ button {
     flex: 1 1 auto;
     height: 19px;
     padding: 0 6px 1px;
-    color: #000;
+    color: black;
     font: inherit;
     text-align: center;
     background: linear-gradient(180deg,
@@ -3028,7 +3040,7 @@ button {
     font: inherit;
     line-height: 13px;
     text-align: center;
-    cursor: default;
+    cursor: url("../cur/d.cur"), default;
 }
 
 .arp-btn img {
@@ -3076,6 +3088,7 @@ button {
 .arp select {
     width: 113px;
     height: 19px;
+    cursor: url("../cur/d.cur"), default;
 }
 
 .arp input[type=checkbox] {
@@ -3086,11 +3099,12 @@ button {
     height: 13px;
     box-shadow: none;
     border: 1px solid #1d5281;
-    background: linear-gradient(135deg, #dcdcd7, #fff);
+    background: linear-gradient(135deg, #dcdcd7, white);
     border-radius: 2px;
+    cursor: url("../cur/d.cur"), default;
 }
 
-.arp input[type=checkbox]:hover{
+.arp input[type=checkbox]:hover {
     box-shadow: inset -2px -2px #f8b636, inset 2px 2px #fedf9c
 }
 
@@ -3108,7 +3122,7 @@ button {
 
 .arp-row {
     padding: 3px 8px 3px 2px;
-    cursor: default;
+    cursor: url("../cur/d.cur"), default;
 }
 
 .arp-row.sel {
@@ -3182,5 +3196,362 @@ button {
     width: auto;
     min-width: 75px;
     padding: 0 10px;
+    box-shadow: none;
+}
+
+#calcWindow {
+    width: 258px;
+    height: 265px;
+    min-width: 0;
+    min-height: 0;
+    resize: none;
+}
+
+#calcWindow .winbtn[aria-label=Maximize] {
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.wincon.calcc {
+    display: flex;
+    flex-direction: column;
+    background: #ece9d8;
+    font: 11px Tahoma, 'Noto Sans', sans-serif;
+    color: black;
+    padding-bottom: 8px;
+}
+
+.calcc .menu,
+.ntc .menu {
+    height: 19px;
+}
+
+.calcc .menu span,
+.ntc .menu {
+    padding: 2px 7px;
+}
+
+.calc-disp {
+    height: 23px;
+    margin: 2px 6px 0 7px;
+    padding: 0 4px;
+    line-height: 21px;
+    text-align: right;
+    background: white;
+    border: 1px solid #7f9db9;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.calc-top {
+    display: flex;
+    align-items: flex-end;
+    gap: 5px;
+    height: 25px;
+    margin-top: 14px;
+    padding-left: 12px;
+}
+
+.calc-mem {
+    width: 26px;
+    height: 24px;
+    margin-right: 11px;
+    line-height: 22px;
+    text-align: center;
+    border: 1px solid #7f9db9;
+    background: #ece9d8;
+}
+
+.calc-pad {
+    margin-top: 3px;
+    padding-left: 8px;
+}
+
+.calc-row {
+    display: flex;
+    gap: 5px;
+    margin-top: 8px;
+}
+
+.calc-row .mem {
+    margin-right: 7px;
+}
+
+.calcc .xpbtn {
+    width: 34px;
+    height: 25px;
+    box-shadow: none;
+}
+
+.calcc .xpbtn:hover {
+    box-shadow: inset -1px 1px #fff0cf, inset 1px 2px #fdd889, inset -2px 2px #fbc761, inset 2px -2px #e5a01a;
+}
+
+.calcc .xpbtn:active {
+    box-shadow: none;
+}
+
+.calcc .xpbtn.bs {
+    width: 61px;
+}
+
+.calcc .xpbtn.wide {
+    width: 60px;
+}
+
+.calcc .xpbtn.r {
+    color: #f00;
+}
+
+.calcc .xpbtn.b {
+    color: #00f;
+}
+
+.wincon.ntc {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: white;
+}
+
+.npinp {
+    flex: 1;
+    width: 100%;
+    min-height: 0;
+    box-sizing: border-box;
+    resize: none;
+    border: none;
+    outline: none;
+    padding: 2px;
+    background: white;
+    color: black;
+    font: 13px 'Lucida Console', 'Courier New', monospace;
+    white-space: pre-wrap;
+    overflow: auto;
+}
+
+.opt.dis {
+    pointer-events: none;
+    filter: saturate(0);
+}
+
+.trh {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+    padding-left: 1px;
+}
+
+#trayHelp {
+    display: block;
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+    cursor: url(../cur/p.cur), pointer;
+}
+
+#expand {
+    position: relative;
+    z-index: 2;
+    align-items: center;
+    flex-shrink: 0;
+    object-fit: contain;
+    display: block;
+    width: 19px;
+    height: 19px;
+    margin-left: -9px;
+}
+
+.trabal {
+    position: absolute;
+    right: -8px;
+    bottom: 30px;
+    z-index: 10000;
+    width: 245px;
+    padding: 8px;
+    padding-bottom: 0;
+    color: #000;
+    background: #ffffe1;
+    border: 2px solid black;
+    border-radius: 8px;
+    box-shadow: 2px 2px 6px #0004;
+    font: 12px Tahoma, sans-serif;
+    animation: balloon-in 180ms ease-out;
+}
+
+.trabal::before {
+    content: "";
+    position: absolute;
+    right: 16px;
+    bottom: -17px;
+    width: 22px;
+    height: 17px;
+    background: #000;
+    clip-path: polygon(0 0, 100% 0, 82% 100%);
+    pointer-events: none;
+}
+
+.trabal::after {
+    content: "";
+    position: absolute;
+    right: 18px;
+    bottom: -13px;
+    width: 18px;
+    height: 14px;
+    background: #ffffe1;
+    clip-path: polygon(0 0, 100% 0, 82% 100%);
+    pointer-events: none;
+}
+
+.trabal[hidden] {
+    display: none;
+}
+
+.trabal strong {
+    display: block;
+    margin-bottom: 7px;
+    padding-right: 18px;
+}
+
+.trabal p {
+    margin: 0 0 10px;
+}
+
+.balcl {
+    position: absolute;
+    top: 4px;
+    right: 5px;
+    background: transparent;
+    color: #aa9d8e;
+    border: 1px solid #aa9d8e;
+    border-radius: 2px;
+    background: #fffff1;
+    font-size: 10px;
+    padding: 2px;
+    font-weight: 600;
+    cursor: url(../cur/p.cur), pointer;
+    height: 16px;
+    width: 16px;
+    line-height: 2px;
+}
+
+.balcl:hover {
+    background: #eec555;
+    color: white;
+}
+
+.balcl:active {
+    background: #eec555;
+    color: white;
+    filter: brightness(0.75);
+}
+
+@keyframes balloon-in {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+.cm-item {
+    position: relative;
+}
+
+.cm-ico {
+    position: absolute;
+    left: 4px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 22px;
+    height: 16px;
+    flex-shrink: 0;
+    object-fit: contain;
+    pointer-events: none;
+    padding-right: 6px;
+}
+
+.cm-item:has(> .cm-ico) {
+    height: 20px;
+    padding-left: 24px;
+    gap: 6px;
+}
+
+#owWindow{
+    width: 425px;
+    height: 269px;
+}
+
+.dlgbody.ow {
+    position:relative;
+    padding: 0;
+}
+
+.ow>* {
+    position: absolute;
+}
+
+.ow-ico {
+    left: 12px;
+    top: 9px;
+    width: 32px;
+    height: 32px;
+}
+
+.ow-t {
+    white-space: nowrap;
+}
+
+.ow-p {
+    left: 14px;
+    top: 60px;
+    width: 365px;
+    margin: 0;
+    line-height: 15px;
+}
+
+.ow-r {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    white-space: nowrap;
+}
+
+.ow-r input {
+    appearance: none;
+    -webkit-appearance: none;
+    margin: 0;
+    width: 13px;
+    height: 13px;
+    border: 1px solid #1d5281;
+    line-height: 16px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, rgba(220, 220, 215, 1) 0%, rgba(255, 255, 255, 1) 100%);
+}
+
+.ow-r input:checked {
+    background:
+        radial-gradient(circle, #43c33f 0 3px, transparent 3.5px),
+        linear-gradient(135deg, #dcdcd7 0%, #fff 100%);
+}
+
+.ow-r input:focus-visible+span {
+    outline: 1px dotted #000;
+}
+
+.dlgbody.ow .xpbtn {
+    width: 75px;
+    height: 23px;
+}
+
+.dlgbody.ow .xpbtn:hover {
+    box-shadow: inset -1px 1px #fff0cf, inset 1px 2px #fdd889, inset -2px 2px #fbc761, inset 2px -2px #e5a01a;
+}
+
+.dlgbody.ow .xpbtn:active {
     box-shadow: none;
 }
