@@ -29,13 +29,21 @@ This is a browser-based portfolio experience, not an actual operating system. So
 <details>
 <summary><b>Click to expand screenshots</b></summary>
 
+### BIOS Prompt Screen
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/a79a7473-d364-47bc-bb6a-f41a4f28e287" />
+
+
 ### Boot Screen
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/ca369778-acb7-4a66-a1c9-f33addac75d1" />
 
 ### Welcome Screen
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/ec1fce48-011b-4bf3-be3e-0286066d135c" />
 
 ### Desktop Environment
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/8c9972c0-7584-4016-83dd-079d180daa03" />
 
 ### Logged off Screen
+<img width="1918" height="1079" alt="image" src="https://github.com/user-attachments/assets/95ab3e76-4720-4a16-adc0-085ba6c49482" />
 
 </details>
 
