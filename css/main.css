@@ -146,7 +146,7 @@ button {
     background: transparent;
     background-image: url(../images/v5_58.png);
     border: 0;
-    cursor: url("../cur/d.cur"), default;
+    cursor: url("../cur/d.cur"), default!important;
 }
 
 .start-button:hover {
