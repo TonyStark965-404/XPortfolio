@@ -5,7 +5,7 @@
 **A personal portfolio disguised as a nostalgic Windows XP desktop, wrapped in the classic Luna experience.**
 
 [![Visit XPortfolio](https://img.shields.io/badge/Visit-XPortfolio-0078D7)](https://tonystark965-404.github.io/XPortfolio/)
-[![Visit XPortfolio (Alt)](https://img.shields.io/badge/Visit-XPortfolio_Alt-181717)](https://github.com/TonyStark965-404/XPortfolio)
+[![Visit XPortfolio (Alt)](https://img.shields.io/badge/Visit-XPortfolio(Alt)-181717)](https://github.com/TonyStark965-404/XPortfolio)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
