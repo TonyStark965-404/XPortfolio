@@ -16,7 +16,7 @@
 
 ## About
 
-**Windows XPortfolio** is a personal portfolio that recreates the familiar look and feel of the classic Windows XP desktop. Instead of presenting projects and profiles through a conventional webpage, it lets visitors explore them through an interactive desktop environment inspired by the iconic Luna visual style.
+**Windows XPortfolio** is my personal portfolio that tries to recreate the familiar look and feel of the classic Windows XP desktop as accurately as possible. Instead of presenting projects and profiles through a conventional plain and boring webpage, it lets visitors explore them through an interactive desktop environment inspired by the iconic Luna visual style.
 
 From desktop icons and the Start menu to draggable app windows and a familiar Explorer interface, the experience combines retro nostalgia with modern web development. Explore my completed projects, browse repositories, discover online profiles, and see what I'm currently up to — all through a desktop that feels like Windows XP.
 
@@ -73,9 +73,8 @@ This is a browser-based portfolio experience, not an actual operating system. So
 
 ### Personalization & System UI
 
-- **Control Panel** — access desktop appearance settings.
-- **Wallpaper selection** — personalize the desktop using the available wallpapers.
-- **Display Properties** — a Windows XP-inspired system dialog.
+- **Control Panel** — access desktop appearance settings, System Properties, and Add/Remove programs - to check out all the programs made by me that are here.
+- **Display Properties** — a Windows XP-inspired system dialog that allows you to personalize the desktop using the available wallpapers.
 - **Classic interface details** — familiar icons, window controls, title bars, menus, and desktop interactions.
 
 ---
@@ -86,13 +85,13 @@ This is a browser-based portfolio experience, not an actual operating system. So
 | --- | --- |
 | **Windows Explorer** | Browse the portfolio's virtual folders and project collections. |
 | **My Documents** | Discover completed projects and work. |
-| **My Computer** | Explore ongoing projects, learning, and repository collections. |
-| **Windows Catalog** | Find projects and links to my online profiles. |
+| **My Computer** | Explore ongoing projects, and repository collections. |
+| **Windows Catalog** | Find links to my online profiles. |
 | **Windows Update** | Read updates about my latest project. |
 | **Paint** | A Windows XP-inspired paint application. |
-| **Browser** | An in-desktop browser interface. |
+| **Browser** | A browser inside your browser? |
 | **Games** | Play the included Minesweeper and 2048 games. |
-| **Control Panel** | Access desktop customization options. |
+| **Control Panel** | Access the various options. |
 | **Display Properties** | Explore the system's appearance-related dialog. |
 | **Help & Support** | Learn how to navigate and use the portfolio. |
 
@@ -129,7 +128,7 @@ The project uses a simulated desktop environment to make exploring personal proj
 ### Prerequisites
 
 - A modern web browser.
-- Git, if you want to clone the repository.
+- Git, only if you want to clone the repository (you could just do "Download ZIP" though).
 - A code editor such as Visual Studio Code, if you want to modify the project.
 
 ### Run Locally
@@ -140,10 +139,11 @@ Clone the repository:
 git clone https://github.com/TonyStark965-404/XPortfolio.git
 cd XPortfolio
 ```
+(again, you could just do "Download ZIP" though)
 
 Open `index.html` in your browser to launch the portfolio.
 
-Alternatively, open the folder in VS Code and use a local development server to run the website.
+Alternatively, open the folder in VS Code and open it in the Integrated Browser there to run the website (sounds don't work here though).
 
 
 - **`index.html`** — desktop layout, application interfaces, and portfolio content.
@@ -221,6 +221,6 @@ Potential areas for improvement include:
 
 Made with HTML, CSS, and JavaScript.
 
-[**Explore the Repository**](https://github.com/TonyStark965-404/XPortfolio)
+[**You are Here**](https://github.com/TonyStark965-404/XPortfolio)
 
 </div>
