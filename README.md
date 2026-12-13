@@ -1,7 +1,7 @@
  <div align="center">
 
 # Windows XPortfolio
----
+
 **A personal portfolio disguised as a nostalgic Windows XP desktop, wrapped in the classic eXPerience (pun intended).**
 
 [![Visit XPortfolio](https://img.shields.io/badge/Visit-XPortfolio-0078D7)](https://tonystark965-404.github.io/XPortfolio/)
@@ -15,13 +15,13 @@
 ---
 
 ## About
----
+
 **Windows XPortfolio** is my personal portfolio that tries to recreate the familiar look and feel of the classic Windows XP desktop as accurately as possible. It's designed to give more of a WebOS feel than a generic portfolio. With Dialog boxes, Classic Start Menu, Apps, Windows, and various screens (like Boot Screens and such) taken almost 1:1 from Windows XP.
 
 ---
 
 ## Preview Gallery
----
+
 <details>
 <summary><b>Click to expand screenshots</b></summary>
 
@@ -46,7 +46,7 @@
 ---
 
 ## Features
----
+
 ### Desktop Environment & Shell
 
 - **Windows XP-inspired interface** — a nostalgic desktop built around the classic Windows XP visual style.
@@ -60,7 +60,7 @@
 - **Resize Windows** - You can resize most windows by using the small handle at the bottom right corner.
 
 ### Personalization & System UI
----
+
 - **Control Panel** — access desktop appearance settings, System Properties, and Add/Remove programs - to check out all the programs made by me that are here.
 - **Display Properties** — personalize the desktop using the available wallpapers.
 - **System Properties** - a visual recreation of the Windows XP System Properties dialog for this project.
@@ -105,7 +105,7 @@ XPortfolio is built with HTML, CSS and JavaScript, where the Notepad content and
 ---
 
 ## Getting Started
----
+
 Clone the repository:
 
 ```
@@ -119,7 +119,7 @@ Open `index.html` in your browser to run locally or open the folder in VS Code o
 ---
 
 ## How to Navigate
----
+
 1. **Log in to the desktop:** Just open and follow what it says on screen.
 2. **Open applications:** double-click desktop icons or use the Start menu.
 3. **Move windows:** drag an application's title bar.
@@ -132,7 +132,7 @@ Open `index.html` in your browser to run locally or open the folder in VS Code o
 ---
 
 ## Privacy & Limitations
----
+
 - XPortfolio is a browser-based portfolio, not a real operating system.
 - Its desktop folders are virtual portfolio navigation, not access to your computer's actual filesystem.
 - Some interface elements are visual demonstrations and may not have the full functionality of their Windows XP counterparts.
@@ -141,7 +141,7 @@ Open `index.html` in your browser to run locally or open the folder in VS Code o
 ---
 
 ## Asset Credits
----
+
 | Asset / Component | Creator / Source |
 | --- | --- |
 | **Windows XP UI Styling** | [XP.css](https://botoxparty.github.io/XP.css/) — a Windows XP-inspired CSS library |
@@ -155,7 +155,7 @@ Open `index.html` in your browser to run locally or open the folder in VS Code o
 *Windows XP is a trademark of Microsoft Corporation. XPortfolio is an independent, fan-made project and is not affiliated with or endorsed by Microsoft.*
 
 ## Roadmap & Future Plans
----
+
 Later on, I might add:
 
 - A system that actually extracts the project structures from my repos so it can update itself automatically without me having to update everything every time I make a new project.
@@ -163,13 +163,13 @@ Later on, I might add:
 ---
 
 ## Known Issues
----
+
 - The animations are a bit too fluid by Windows XP standards, but I guess that's OK, since it's both an HTML limitation and the icons and wallpapers are already upscaled versions.
 - The "C:\" directory remains unusable for now.
 ---
 
 ## Notes
----
+
 - **Windows XPortfolio is a personal, fan-made portfolio project** inspired by the Windows XP interface. It is not affiliated with or endorsed by Microsoft.
 - The familiar desktop design is intended as a fun, nostalgic way to present personal projects, experiments, and online profiles.
 - Some interface elements intentionally imitate the appearance of classic Windows XP features without reproducing the complete functionality of the original operating system.
