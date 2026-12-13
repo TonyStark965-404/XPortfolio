@@ -1,7 +1,7 @@
  <div align="center">
 
 # Windows XPortfolio
-
+---
 **A personal portfolio disguised as a nostalgic Windows XP desktop, wrapped in the classic eXPerience (pun intended).**
 
 [![Visit XPortfolio](https://img.shields.io/badge/Visit-XPortfolio-0078D7)](https://tonystark965-404.github.io/XPortfolio/)
@@ -15,13 +15,13 @@
 ---
 
 ## About
-
+---
 **Windows XPortfolio** is my personal portfolio that tries to recreate the familiar look and feel of the classic Windows XP desktop as accurately as possible. It's designed to give more of a WebOS feel than a generic portfolio. With Dialog boxes, Classic Start Menu, Apps, Windows, and various screens (like Boot Screens and such) taken almost 1:1 from Windows XP.
 
 ---
 
 ## Preview Gallery
-
+---
 <details>
 <summary><b>Click to expand screenshots</b></summary>
 
@@ -46,7 +46,7 @@
 ---
 
 ## Features
-
+---
 ### Desktop Environment & Shell
 
 - **Windows XP-inspired interface** — a nostalgic desktop built around the classic Windows XP visual style.
@@ -56,35 +56,27 @@
 - **Window management** — drag windows by their title bars and minimize, maximize, restore, or close them.
 - **Window focus** — bring applications to the foreground and manage multiple open windows.
 - **Context menus** — custom Windows XP-style right-click menus for supported areas.
-- **Session screens** — simulated log-off, shutdown, and restart experiences.
-- You can resize most windows by using the small handle at the bottom right corner.
-
-### Portfolio & Project Discovery
-
-- **My Documents** — explore completed projects.
-- **My Computer** — browse current work, learning projects, and repository collections.
-- **Windows Update** — view information about my latest project and recent updates.
-- **Windows Catalog** — discover links to my online profiles.
-- **Recycle Bin** — find projects that have been cancelled or postponed.
-- **Help & Support** — an integrated guide explaining the desktop and how to navigate it.
+- **Session screens** — simulated startup, log-off, shutdown, and restart experiences.
+- **Resize Windows** - You can resize most windows by using the small handle at the bottom right corner.
 
 ### Personalization & System UI
-
+---
 - **Control Panel** — access desktop appearance settings, System Properties, and Add/Remove programs - to check out all the programs made by me that are here.
 - **Display Properties** — personalize the desktop using the available wallpapers.
+- **System Properties** - a visual recreation of the Windows XP System Properties dialog for this project.
 
 ---
 
-## Built-in Applications
+## Built-in Applications (not apps, because this sounds more XP-era-ish)
 
-| Application | Description |
+| Application/Location | Description |
 | --- | --- |
 | **Windows Explorer** | Browse the portfolio's virtual folders and project collections. |
 | **My Documents** | Discover completed projects and work. |
-| **My Computer** | Explore ongoing projects, and repository collections. |
+| **My Computer** | Explore the projects virtual filesystem. |
 | **Windows Catalog** | Find links to my online profiles. |
 | **Windows Update** | Read updates about my latest project. |
-| **Paint** | A Windows XP-inspired paint application. |
+| **Paint** | A Windows XP-inspired paint application based on JSPaint. |
 | **Browser** | A browser inside your browser? |
 | **Games** | Play the included Minesweeper and 2048 games. |
 | **Control Panel** | Access the various options. |
@@ -127,7 +119,7 @@ Open `index.html` in your browser to run locally or open the folder in VS Code o
 ---
 
 ## How to Navigate
-
+---
 1. **Log in to the desktop:** Just open and follow what it says on screen.
 2. **Open applications:** double-click desktop icons or use the Start menu.
 3. **Move windows:** drag an application's title bar.
@@ -140,7 +132,7 @@ Open `index.html` in your browser to run locally or open the folder in VS Code o
 ---
 
 ## Privacy & Limitations
-
+---
 - XPortfolio is a browser-based portfolio, not a real operating system.
 - Its desktop folders are virtual portfolio navigation, not access to your computer's actual filesystem.
 - Some interface elements are visual demonstrations and may not have the full functionality of their Windows XP counterparts.
@@ -149,7 +141,7 @@ Open `index.html` in your browser to run locally or open the folder in VS Code o
 ---
 
 ## Asset Credits
-
+---
 | Asset / Component | Creator / Source |
 | --- | --- |
 | **Windows XP UI Styling** | [XP.css](https://botoxparty.github.io/XP.css/) — a Windows XP-inspired CSS library |
