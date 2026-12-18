@@ -1,5 +1,3 @@
- <div align="center">
-
 # Windows XPortfolio
 
 **A personal portfolio disguised as a nostalgic Windows XP desktop, wrapped in the classic eXPerience (pun intended).**
@@ -10,8 +8,6 @@
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 
-</div>
-
 ---
 
 ## About
@@ -21,9 +17,6 @@
 ---
 
 ## Preview Gallery
-
-<details>
-<summary><b>Click to expand screenshots</b></summary>
 
 ### BIOS Prompt Screen
 <img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/a79a7473-d364-47bc-bb6a-f41a4f28e287" />
@@ -40,8 +33,6 @@
 
 ### Logged off Screen
 <img width="1918" height="1079" alt="image" src="https://github.com/user-attachments/assets/95ab3e76-4720-4a16-adc0-085ba6c49482" />
-
-</details>
 
 ---
 
@@ -69,19 +60,17 @@
 
 ## Built-in Applications (not apps, because this sounds more XP-era-ish)
 
-| Application/Location | Description |
-| --- | --- |
-| **Windows Explorer** | Browse the portfolio's virtual folders and project collections. |
-| **My Documents** | Discover completed projects and work. |
-| **My Computer** | Explore the projects virtual filesystem. |
-| **Windows Catalog** | Find links to my online profiles. |
-| **Windows Update** | Read updates about my latest project. |
-| **Paint** | A Windows XP-inspired paint application based on JSPaint. |
-| **Browser** | A browser inside your browser? |
-| **Games** | Play the included Minesweeper and 2048 games. |
-| **Control Panel** | Access the various options. |
-| **Display Properties** | Explore the system's appearance-related dialog. |
-| **Help & Support** | Learn how to navigate and use the portfolio. |
+**Windows Explorer:**   Browse the portfolio's virtual folders and project collections.  
+**My Documents:** Discover completed projects and work.  
+**My Computer:**   Explore the projects virtual filesystem.  
+**Windows Catalog:**   Find links to my online profiles.  
+**Windows Update:**   Read updates about my latest project.  
+**Paint:**   A Windows XP-inspired paint application based on JSPaint.  
+**Browser:**   A browser inside your browser?  
+**Games:**   Play the included Minesweeper and 2048 games.  
+**Control Panel:**   Access the various options.  
+**Display Properties:**   Explore the system's appearance-related dialog.  
+**Help & Support:**   Learn how to navigate and use the portfolio.  
 
 *Some application interfaces and options are demonstrations of the original Windows XP experience; not every element represents a fully implemented operating-system feature.*
 
@@ -89,12 +78,11 @@
 
 ## Tech Stack
 
-| Layer | Technology |
-| --- | --- |
-| Structure | HTML5 |
-| Styling & Layout | CSS3 |
-| Interactivity | Vanilla JavaScript |
-| Typography | Google Fonts — Inter |
+
+HTML5
+CSS3
+Vanilla JavaScript
+Google Fonts — Inter
 
 ---
 
@@ -142,11 +130,9 @@ Open `index.html` in your browser to run locally or open the folder in VS Code o
 
 ## Asset Credits
 
-| Asset / Component | Creator / Source |
-| --- | --- |
-| **Windows XP UI Styling** | [XP.css](https://botoxparty.github.io/XP.css/) — a Windows XP-inspired CSS library |
-| **Windows XP Icons** | [marchmountain on DeviantArt](https://www.deviantart.com/marchmountain) |
-| **Desktop Wallpapers** | AI-upscaled versions of the original wallpaper images |
+**Windows XP UI Styling:** [XP.css](https://botoxparty.github.io/XP.css/) — a Windows XP-inspired CSS library  
+**Windows XP Icons:** [marchmountain on DeviantArt](https://www.deviantart.com/marchmountain)  
+**Desktop Wallpapers:** AI-upscaled versions of the original wallpaper images  
 
 *Some other visual assets like the taskbar and start menu are made by me in Figma using screenshots of actual Windows XP as reference.*
 
